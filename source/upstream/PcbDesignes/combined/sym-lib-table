@@ -1,0 +1,5 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "SAMD")(type "KiCad")(uri "${KIPRJMOD}/MCU_Microchip_SAMD/MCU_Microchip_SAMD.kicad_sym")(options "")(descr ""))
+  (lib (name "combined-rescue")(type "KiCad")(uri "${KIPRJMOD}/combined-rescue.kicad_sym")(options "")(descr ""))
+)
