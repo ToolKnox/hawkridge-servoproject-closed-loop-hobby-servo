@@ -1,0 +1,2804 @@
+{
+ "kind": "github",
+ "repo": "https://github.com/adamb314/ServoProject",
+ "commit": "7a80c914be54e71f6d608ed3854188e269883d7c",
+ "tree": "f68749e2461970c8e41497c15cd3926899fb4328",
+ "commit_date": "2024-04-01T07:14:04Z",
+ "files": [
+  {
+   "path": ".github/workflows/py.yaml",
+   "bytes": 873,
+   "git_blob_sha": "416e63b211c454bcadf4ee66810be7d681453151",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "f69a3f5ad3332956ab37dad5bfca64ffa94ce0fcbb76506b078d503118ca945c"
+  },
+  {
+   "path": ".gitignore",
+   "bytes": 258,
+   "git_blob_sha": "92afe5954188f8bc0cdd27632e40a48572609a37",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "e0f3d0ad880eab292d2e3a04200c5b3aad2b8a93c43852668b7f847c2f6506ce"
+  },
+  {
+   "path": "ArduinoLibrary/ServoProjectController/CppArray.h",
+   "bytes": 1596,
+   "git_blob_sha": "05841790e5d229b5947bb923aa153689fb2f88aa",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "442cce527480f08d44ba9246ed80c3ffad12a427c152f946f66e62527e7f9221"
+  },
+  {
+   "path": "ArduinoLibrary/ServoProjectController/FixedMemVector.h",
+   "bytes": 3294,
+   "git_blob_sha": "2c6d8dedaa4e61c1c5ae012dcf8551bf83cb6942",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "7c315c4e57ac43ba2bec38ac07db56e3defdc24b045ec44fa57ec32abe3cc1f5"
+  },
+  {
+   "path": "ArduinoLibrary/ServoProjectController/LICENSE.txt",
+   "bytes": 253,
+   "git_blob_sha": "664386830082950a93ca2609f5b6328d39818dcb",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "7ff34c9bef4e319e3190731fb05982c22f1fa105888371c24c628fe3fed1b893"
+  },
+  {
+   "path": "ArduinoLibrary/ServoProjectController/SerialComOptimizer.cpp",
+   "bytes": 4978,
+   "git_blob_sha": "049da43a561a228bc7a0c86691aa284416190fc6",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "6b1a1d3c5900592113d26045b396587637e641d801812016fa00115717a86ec3"
+  },
+  {
+   "path": "ArduinoLibrary/ServoProjectController/SerialComOptimizer.h",
+   "bytes": 1067,
+   "git_blob_sha": "ae975b2f98d9cf95bdc29da9b149addd1910e535",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "39ff73acafb35f7b8db91b6119d93ce9cf4b5bbecc7589a29b74842c4733b93f"
+  },
+  {
+   "path": "ArduinoLibrary/ServoProjectController/ServoProjectController.cpp",
+   "bytes": 15414,
+   "git_blob_sha": "bdf98169874a0b288c0329cf809ca51e4ee16917",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "0b80062aec7ba20904bda22c3c6463fb289c8e8048a147a48693e031e706a1ac"
+  },
+  {
+   "path": "ArduinoLibrary/ServoProjectController/ServoProjectController.h",
+   "bytes": 15287,
+   "git_blob_sha": "8484115da3d898d85ee4a10e57e4787bba5ac644",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "a82341b29a462404edf1c82b19f566228b2d9136cfa274d38080f82d438324cf"
+  },
+  {
+   "path": "ArduinoLibrary/ServoProjectController/defaultErrorFunctions.cpp",
+   "bytes": 184,
+   "git_blob_sha": "e757a7b6cc5235de6daac99966aa7653eab81ef1",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "3a155e6a3ad07fc13ecdcf85a3307f6786112e5af22266ffccab23e532c8c007"
+  },
+  {
+   "path": "ArduinoLibrary/ServoProjectController/examples/ArduinoDemo/ArduinoDemo.ino",
+   "bytes": 4112,
+   "git_blob_sha": "557ac62fb71167f49823a944a22518f39d10ef7c",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "8e6d6eaddc1c18b0d1066ecde03edbbccc28db63da1407bbbf3200c654ec7357"
+  },
+  {
+   "path": "ArduinoLibrary/ServoProjectController/examples/ArduinoDemo/Makefile",
+   "bytes": 820,
+   "git_blob_sha": "75bcbe006d82549c43f63b3e6affcddb528eddc9",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "ea6c082e9f19b5b91f98932d4ae710845ab79553967db99fa7e43a2bfab6c6ee"
+  },
+  {
+   "path": "ArduinoLibrary/ServoProjectController/keywords.txt",
+   "bytes": 1586,
+   "git_blob_sha": "c949c1d5f3cd93b5ee04a32456b32e7c75c69aae",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "55b29a92f07b62fa6e61b46f3586803ffca13bdc5d8d3793c7964a9e337c427d"
+  },
+  {
+   "path": "ArduinoLibrary/ServoProjectController/library.properties",
+   "bytes": 299,
+   "git_blob_sha": "6e5f117ea17dadd39b20079d2d9f528494c90ab7",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "035d8ca106905a3b76d75a57ce9b1d24bcf68eefff81facc4ac56b488bc6c70d"
+  },
+  {
+   "path": "ArduinoLibrary/ServoProjectController/stdmin.h",
+   "bytes": 2468,
+   "git_blob_sha": "7706f1edc0654f0e9e1cd8e1d87b6bab4de83531",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "49f4519bb2570e462d854c153f224a65cd935b524ae0e4213fd35fe8e7da745c"
+  },
+  {
+   "path": "ArduinoSketch/ArduinoSketch.ino",
+   "bytes": 588,
+   "git_blob_sha": "86e2c17d4681fe67948c49807bf82ae5704994cb",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "a9ef436f30f4b2ca957fae23c67bd842ba530d8f0c489969c085b4d0823f636e"
+  },
+  {
+   "path": "ArduinoSketch/Makefile",
+   "bytes": 816,
+   "git_blob_sha": "5aa18a86a1962739c3dccaee719138d78deb329d",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "e641a66aa1d4c16b3f068e2c87e30b42579dbab466d99795419568fa41bc254d"
+  },
+  {
+   "path": "ArduinoSketch/config/default.h",
+   "bytes": 3922,
+   "git_blob_sha": "f2250afc37fbd02c898e11a42e4d3814d2a88c46",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "3e2946ff212427699dadb779947fbb06a2fc6e060ecb04d6dcbab32193c37693"
+  },
+  {
+   "path": "ArduinoSketch/config/defaultDS3225.h",
+   "bytes": 4186,
+   "git_blob_sha": "aea3554254edfa10703c75d3cc5bdb39d39344c1",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "2ade45e300b57e9899fad97b34a9a485bd1a67264b027d416e211eec126130e1"
+  },
+  {
+   "path": "ArduinoSketch/config/defaultMG90S.h",
+   "bytes": 4180,
+   "git_blob_sha": "bfe269961d13ef7ef83c22215c83da75d46de19f",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "5e18627f47c545ae375ebbb59d9e961d44cb27fda1d6b483e9cd32645e94061a"
+  },
+  {
+   "path": "ArduinoSketch/config/defaultSim.h",
+   "bytes": 4068,
+   "git_blob_sha": "18c8c990df987920aa49d1fe61df719f7f5e628d",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "f747e844f237364012175f2bfa6c350f94f3041f33a4862208415efcfd1869ac"
+  },
+  {
+   "path": "ArduinoSketch/config/usbToSerial.h",
+   "bytes": 782,
+   "git_blob_sha": "8df68277174d9f16a0446e6b8329858e1e35d02b",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "56115962271ac190dc3a58ce8510103445b58cb3d57d64144866c2d43a93289d"
+  },
+  {
+   "path": "ArduinoSketch/configSelector.py",
+   "bytes": 3684,
+   "git_blob_sha": "db6284ed07984679451fd08063f9afd94706dff1",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "f818417db75c527ea5b2caad7a9aec52e97b293925db8c2759b0d730659a6b54"
+  },
+  {
+   "path": "ArduinoSketch/configurationWizard.py",
+   "bytes": 1502,
+   "git_blob_sha": "8b90cc5298ce5b39ba6adfb100b79ab65befc926",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "42c7bdb1e004e008a7a946eda10a7b4c94244a91f07af94109b7e85d41836507"
+  },
+  {
+   "path": "ArduinoSketch/defaultConfigHolder.h",
+   "bytes": 3166,
+   "git_blob_sha": "7e131ff0cf636fcdf44705169d07730ea2e65a45",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "856a8db250185b74cd503212c69df558b1f9b24cdace27b7d1235648804bc74c"
+  },
+  {
+   "path": "ArduinoSketch/src/ArduinoC++BugFixes.cpp",
+   "bytes": 32,
+   "git_blob_sha": "e624aff4aadf4e8ea63d977fcce2f79a30ce6bb4",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "3dc78036f73f04dc3edda1fa9c86b746acfea6b36960e3124a086401e9989d09"
+  },
+  {
+   "path": "ArduinoSketch/src/ArduinoC++BugFixes.h",
+   "bytes": 321,
+   "git_blob_sha": "717253d694a04bbebb7c8f4ee0b8161ca76c05be",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "7b9b7671307aa9146bf87098746a1b8c90b0de6cf581f4ba5441f535eced3524"
+  },
+  {
+   "path": "ArduinoSketch/src/Communication/Communication.cpp",
+   "bytes": 10840,
+   "git_blob_sha": "18c1f6ce1ece0eca1dae774d6d0dc15cd9190aa4",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "b0a7f95e783906b4faa85da831430c6d5f234cfe67d9e48a663dacc65f92ebe9"
+  },
+  {
+   "path": "ArduinoSketch/src/Communication/Communication.h",
+   "bytes": 1959,
+   "git_blob_sha": "6667f79d168d4b5eb7d8590976f65ca3e9f35fa7",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "bca2a8b0acf77869c9e49462080c99a5342978abf6420834e75312b50b9ffd42"
+  },
+  {
+   "path": "ArduinoSketch/src/Communication/CommunicationHandlers.cpp",
+   "bytes": 10572,
+   "git_blob_sha": "6cf6630c22c87815cb0e3548c70913d5563fdd77",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "d5c41e60861063a0986ea8b7ed55243e5834d80e119ab6b64e059ca5066d472a"
+  },
+  {
+   "path": "ArduinoSketch/src/Communication/CommunicationHandlers.h",
+   "bytes": 3921,
+   "git_blob_sha": "69db30af2d4684a6071c7401a5131681fc52a394",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "64aef55b72c3b420d50e029def9ceb34f0a3508a1befc67044c6df2df07cf14d"
+  },
+  {
+   "path": "ArduinoSketch/src/Communication/SerialComOptimizer.cpp",
+   "bytes": 4508,
+   "git_blob_sha": "b927c3242784f5bab16bc004dda70f2457ac3093",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "fa0fb9b489c65140d07c731257bbe2e42d809ea803744d5bce8593bb87f441bb"
+  },
+  {
+   "path": "ArduinoSketch/src/Communication/SerialComOptimizer.h",
+   "bytes": 1058,
+   "git_blob_sha": "cdbfd01c5136394bb5059d581a3e749fba543391",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "9f08fa18eab049d22008f90c9e67dd0e6d06855a6629537b69a42b12185b8fb2"
+  },
+  {
+   "path": "ArduinoSketch/src/Communication/StatusLightHandler.cpp",
+   "bytes": 4408,
+   "git_blob_sha": "422d351bbf5afab1c0bc4cbaff2d8b18d7772ec4",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "1ef1588f483b470bfae095aff997cd3952ae1bae8bf8d8b64d823052ca770a2c"
+  },
+  {
+   "path": "ArduinoSketch/src/Communication/StatusLightHandler.h",
+   "bytes": 868,
+   "git_blob_sha": "c1ee1ca64ec0a150f32338587d18cced61618ba8",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "079b25c676e0aea4c567c6ba7a5d84412e01f9e14d839ac1b8d1fddae7b24387"
+  },
+  {
+   "path": "ArduinoSketch/src/Control/ComplementaryFilter.cpp",
+   "bytes": 1187,
+   "git_blob_sha": "e279598c1cb1a1a3a2669c316946ac948993eab3",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "b4af28bbb5ae1bbfbf524b4fdc27b2cbd3cdad1134cf1e320e6ac4684933c1b4"
+  },
+  {
+   "path": "ArduinoSketch/src/Control/ComplementaryFilter.h",
+   "bytes": 503,
+   "git_blob_sha": "e16cb4bb8e082e8a60255b021e0a5800ba10341e",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "461847925ce3bb610f1799e9c1dee8891e2ad6948fcdfcda42e4235265704efe"
+  },
+  {
+   "path": "ArduinoSketch/src/Control/CurrentControlLoop.cpp",
+   "bytes": 5216,
+   "git_blob_sha": "2ee0101e88c4cdeab3be830990feb21e49d294d1",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "03e1c0f7f3ba6c3cd3faabfe0d31386ea96b1851fdc582fccf1bd01f995eca80"
+  },
+  {
+   "path": "ArduinoSketch/src/Control/CurrentControlLoop.h",
+   "bytes": 3030,
+   "git_blob_sha": "b98f84799f005cf8f56c64a06e93425560b22c14",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "83340bc53183aea18022bbddfdfda8efa0c39566cbb7f3360737d507157aeeff"
+  },
+  {
+   "path": "ArduinoSketch/src/Control/DCServo.cpp",
+   "bytes": 15380,
+   "git_blob_sha": "c05fa9d6c5d5b0d1e41810763ba70c06a90a09a2",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "867f3015b06f8f660987c8e8519469af89af88e4512f28b63dc197b67fb281f8"
+  },
+  {
+   "path": "ArduinoSketch/src/Control/DCServo.h",
+   "bytes": 7201,
+   "git_blob_sha": "c64aa7fad82a243f41899942b3334d81ded7f01d",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "b73d76133b5e64d1b0455c7bd18ab822528356c97377801bacf2619d2467b108"
+  },
+  {
+   "path": "ArduinoSketch/src/Control/KalmanFilter.cpp",
+   "bytes": 1916,
+   "git_blob_sha": "78a6c9785cbfc6672d51c4d74776d6f8e73542af",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "6b958c19efe13aa3225ac4a3dd66b80bee9675da39afc6ddd1496594d78a1e4d"
+  },
+  {
+   "path": "ArduinoSketch/src/Control/KalmanFilter.h",
+   "bytes": 3145,
+   "git_blob_sha": "8f6e3c92a23b17f14f0ea12a8f292775a19032c2",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "1d8192efd928d2fb8c3776a466ca83b9b70d97ad04ae22998d4ed3eaea97aae3"
+  },
+  {
+   "path": "ArduinoSketch/src/Control/ReferenceInterpolator.cpp",
+   "bytes": 3737,
+   "git_blob_sha": "8677678c33782a746e6cea0a13001cc99cc4a6c5",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "9f35d0f122ea90c415182c7b6c47a00295d17a3ee82895866d4c9676149f38a9"
+  },
+  {
+   "path": "ArduinoSketch/src/Control/ReferenceInterpolator.h",
+   "bytes": 1224,
+   "git_blob_sha": "3d43a9aa9abae797b08d71b245be6ccd0084ff4e",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "35c8e6cb70f169dbd76ee61595b9a99ab5860f3226c9cf2b5d5199f66a75e06c"
+  },
+  {
+   "path": "ArduinoSketch/src/Hardware/AdcHandler.cpp",
+   "bytes": 7527,
+   "git_blob_sha": "847c8bdd7d76b7f1e483c89522fe2c552fdf4bbe",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "0dbfcf8b4ed5e473dc7e82bec5348e18ff4f5c15756c9c04ccb2a4ee3ac8b9cc"
+  },
+  {
+   "path": "ArduinoSketch/src/Hardware/AdcHandler.h",
+   "bytes": 2155,
+   "git_blob_sha": "ef42697e9570ab4a400fa1d40541b06c7ec3616e",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "9e199be19b5778d868db17b4091dace534dd5de2760cf69a3dfa1ce12690a96c"
+  },
+  {
+   "path": "ArduinoSketch/src/Hardware/CurrentSampler.cpp",
+   "bytes": 1251,
+   "git_blob_sha": "81ef4e3d0e910edcca5b155c9a38b7b34005b11b",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "08bedf17e87e3fe4686c87c1812c87a84f337f131cfbd78d2bd5231fbee9e97b"
+  },
+  {
+   "path": "ArduinoSketch/src/Hardware/CurrentSampler.h",
+   "bytes": 557,
+   "git_blob_sha": "65ecbbeb5f31120e4e6c7a00d0192d4e7ab33ad9",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "ecd26c05593a91a25844324acfaa7c040445b752420814f7afa447f9399f6047"
+  },
+  {
+   "path": "ArduinoSketch/src/Hardware/EncoderHandler.cpp",
+   "bytes": 1602,
+   "git_blob_sha": "465e61838f375781bca1aa05fc204980f4ba24d5",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "59711a6caee3381931c1628cf5045ec4a27c1e7d9c4c47d8ef6901fad5eee05d"
+  },
+  {
+   "path": "ArduinoSketch/src/Hardware/EncoderHandler.h",
+   "bytes": 1271,
+   "git_blob_sha": "2d3cb3de5a6a94d05bd6755b78d4ee4b871cbd9a",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "54aab6df6070c9bfcc18154863be06f2081a1f4181c63e67312da8612197ff1f"
+  },
+  {
+   "path": "ArduinoSketch/src/Hardware/FailSafeHandler.cpp",
+   "bytes": 1075,
+   "git_blob_sha": "bcbc260d1d433549c8db186c70ffba931b5c9ded",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "b62e903ef977c06a4ba1c0838187b5ef2342e1d3033c585ff7c8114158728900"
+  },
+  {
+   "path": "ArduinoSketch/src/Hardware/FailSafeHandler.h",
+   "bytes": 513,
+   "git_blob_sha": "607cae91dfd9c8fa668083dd3bc4e46ebbc206a4",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "6eb10aac01f86ba82ebd7651d5c5b9cd3b69179151b52d935bc7741c6b1dae0b"
+  },
+  {
+   "path": "ArduinoSketch/src/Hardware/OpticalEncoderHandler.cpp",
+   "bytes": 10549,
+   "git_blob_sha": "546d679a8e0c59323700c1eac7a2549b4813b300",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "6575496fab04450f3eaad59989c2b6b86fa2ee41bd84a91e907b354e2c24363c"
+  },
+  {
+   "path": "ArduinoSketch/src/Hardware/OpticalEncoderHandler.h",
+   "bytes": 3219,
+   "git_blob_sha": "3e7514cc4db9e746eccb0ad0b886d152e61d1a63",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "1ea6426a705106d4ec1e8d4eff742ed1c481f6477264f0e91baaeba565c09182"
+  },
+  {
+   "path": "ArduinoSketch/src/Hardware/PwmHandler.cpp",
+   "bytes": 14810,
+   "git_blob_sha": "e9b51a2c156a1982c363385c50bd8a4465847865",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "20f1531163d99fc2b6502cd80e9714fcf5607b77812be13d402299c7f83ae98e"
+  },
+  {
+   "path": "ArduinoSketch/src/Hardware/PwmHandler.h",
+   "bytes": 5303,
+   "git_blob_sha": "4a78e1280b82d9c40f71be2a0fd40c0f78e26279",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "fb94e06a8425007570a7f3bfead0d60395cacaa3c84fed8716228e372bfa23d1"
+  },
+  {
+   "path": "ArduinoSketch/src/Hardware/ResistiveEncoderHandler.cpp",
+   "bytes": 2131,
+   "git_blob_sha": "a6d51ed9aea18b67fe7aeb88696c45afda2f328d",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "b504e4034e09bd2db6bfae38d86659c174e79b2a8760ff1c56268137766f5c20"
+  },
+  {
+   "path": "ArduinoSketch/src/Hardware/ResistiveEncoderHandler.h",
+   "bytes": 940,
+   "git_blob_sha": "ff43f5011901bbb360c715b7efc509a8304b3828",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "aaf99f3f8c3de170359e09a5fcb80bfb392c67960e34fe81e84ddb8dbe8b9898"
+  },
+  {
+   "path": "ArduinoSketch/src/Hardware/SimulationHandler.cpp",
+   "bytes": 4232,
+   "git_blob_sha": "d9d3169309c27e42f80c105b8dfcb7760fa7640d",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "1541ee7ebf87e5bc130576cf20d5ceb6be7ca1388bf37bc49d0a5352994b0046"
+  },
+  {
+   "path": "ArduinoSketch/src/Hardware/SimulationHandler.h",
+   "bytes": 29423,
+   "git_blob_sha": "cc7e13b0b6107c53fa8c063f4b7a3b4d42700152",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "74bb4e6873f5a96d7efe62aa85b7aef4e516cc4650c2b41fe2c73da4ee4cfd2f"
+  },
+  {
+   "path": "ArduinoSketch/src/Hardware/ThreadHandler.cpp",
+   "bytes": 11937,
+   "git_blob_sha": "e4dc1477b1d983a18c0e96893b26d1c690978dda",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "c8ffebb0bcf907d2fe7ed0fbef22ef0c51dfa116c33b69e0192bdd787f07df69"
+  },
+  {
+   "path": "ArduinoSketch/src/Hardware/ThreadHandler.h",
+   "bytes": 7027,
+   "git_blob_sha": "3e2edff70adcf36efec202f62bcb0af0c32b6ae6",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "925d802a573e55324fc639de830826455f1dee8cf7834c6dd2f0fed103e6794f"
+  },
+  {
+   "path": "ArduinoSketch/src/Hardware/configuringMacros.h",
+   "bytes": 995,
+   "git_blob_sha": "044950dadc7b7609726bdf9786119d3f904d7b9a",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "31c1b2524b1e2d8f1cc77a60f8d761f4065ed905b8497fed5cabed481008c7b9"
+  },
+  {
+   "path": "ArduinoSketch/src/Hardware/platformSpecificClasses.cpp",
+   "bytes": 8587,
+   "git_blob_sha": "30ee6120d50975c9db20a397613159ca9b27e680",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "83403e0d5514a802ed5152e03ae451df23f0d565cffccbd14b1d6dd4b42bbde7"
+  },
+  {
+   "path": "ArduinoSketch/src/Hardware/platformSpecificClasses.h",
+   "bytes": 2093,
+   "git_blob_sha": "a0e32956a9d9d98ba8ad7adcdfc31fc3cef6afea",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "582d13bdd7745a0ab4de3486c392303dd4c3d5d57e90e9e6831945f171b51f62"
+  },
+  {
+   "path": "ArduinoSketch/src/SampleAveragingHandler.h",
+   "bytes": 2159,
+   "git_blob_sha": "3ca1b94ec34bf503eeafa77b44e00b97d64bcbfc",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "3b371aa78535db8872586f720d0593e7f48101e0e7837a33e8075608b1fcb82f"
+  },
+  {
+   "path": "ArduinoSketch/src/adam_stl.h",
+   "bytes": 849,
+   "git_blob_sha": "149040c515d63e09ddb17369ccf5f2ba0f24c4f2",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "42b32cfc80e5b80a4b085d5eff308b5a86139fa01c1896f5da44adfe07d006d6"
+  },
+  {
+   "path": "C++/Demo/.gitignore",
+   "bytes": 94,
+   "git_blob_sha": "9ecfea57b55c7a7e8ba10371c151bba7be9e8322",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "b2c2b73f44a66c1e64383a2ef8476c4247c9de3b618915ba8cc61edc9409d50a"
+  },
+  {
+   "path": "C++/Demo/Makefile",
+   "bytes": 2372,
+   "git_blob_sha": "34b1cb8dffdd83b319c18a9bdbb4aec49825ad10",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "062cca03c6369a728086da8fcea56b76377b6efbf1b9ad0f0512f484e360a02f"
+  },
+  {
+   "path": "C++/Demo/src/main.cpp",
+   "bytes": 6991,
+   "git_blob_sha": "fd657265904a9b7556418ed3e8967af5f611daba",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "0dd2a9be06ffda76430cf075004f80e05e1a1f870b17ef3eb98a7a790b096dd5"
+  },
+  {
+   "path": "C++/Example6dofRobot/.gitignore",
+   "bytes": 94,
+   "git_blob_sha": "9ecfea57b55c7a7e8ba10371c151bba7be9e8322",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "b2c2b73f44a66c1e64383a2ef8476c4247c9de3b618915ba8cc61edc9409d50a"
+  },
+  {
+   "path": "C++/Example6dofRobot/Makefile",
+   "bytes": 2482,
+   "git_blob_sha": "ccc1980739dfa566ab1e6590a662e04f7b0953df",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "ba8665fefc6dee852e3de16628aa5b98256cf58daa7a86599b3462da7ac19952"
+  },
+  {
+   "path": "C++/Example6dofRobot/include/DummyTrajectoryGenerator.h",
+   "bytes": 10239,
+   "git_blob_sha": "bad5612a77dcaf3e98f37996f4590bd70bf7a18e",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "4e88d46af494d9d816fd0dabd5e156eef6562033854b5fdc5858b2b9766eb45a"
+  },
+  {
+   "path": "C++/Example6dofRobot/include/PathAndMoveBuilder.h",
+   "bytes": 8158,
+   "git_blob_sha": "a3dd285f4361f05224171dc73c0f7626023fd1ab",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "397da7c6b7df6529c436aae896a8afc2a64ac8349adef50ae951e2c06d538078"
+  },
+  {
+   "path": "C++/Example6dofRobot/include/Robot.h",
+   "bytes": 2943,
+   "git_blob_sha": "b0228ca7b320f289b61b53d542f1dd5731fb2a1c",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "d095b1d54c4fe268c512f927b106083559d4e76b780c964a363a6316affc305e"
+  },
+  {
+   "path": "C++/Example6dofRobot/include/RobotParameters.h",
+   "bytes": 3561,
+   "git_blob_sha": "9a065c070c02583192411209f59df514e523bd8c",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "5e42b107500b9f1d10b3da2880dc362ddcf063316e258aacb57ac8e66888dc65"
+  },
+  {
+   "path": "C++/Example6dofRobot/include/gui.h",
+   "bytes": 3146,
+   "git_blob_sha": "35674e7c512078d5225ae26bde752cfe361f006c",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "bb05700306507c2ab43fac88fe803fb4d1d3daf3e0467aad0bdd632f39cc0a55"
+  },
+  {
+   "path": "C++/Example6dofRobot/src/PathAndMoveBuilder.cpp",
+   "bytes": 19186,
+   "git_blob_sha": "99ae98592f77ae31ca3c67a9ebc3ee5b0850849c",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "cb9e836caa56de13fddbb62ee66eadcf88f863e4ad70329e71067acddbcc236a"
+  },
+  {
+   "path": "C++/Example6dofRobot/src/Robot.cpp",
+   "bytes": 6326,
+   "git_blob_sha": "3bb6aa8492bff248694f2dc72b6beeca0755e608",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "e4a741914fbdafd852b46d95d7f397755fc351f59d04473e73e80859a9d65414"
+  },
+  {
+   "path": "C++/Example6dofRobot/src/RobotParameters.cpp",
+   "bytes": 14078,
+   "git_blob_sha": "64b3303d33d43e27e5264019f30b5d2dba79848f",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "d9701018a5a7e6e5f719f1f67102360a60dfa5f929be48b97d724b299ad1925c"
+  },
+  {
+   "path": "C++/Example6dofRobot/src/gui.cpp",
+   "bytes": 10800,
+   "git_blob_sha": "12dc9ed0b2622ee42045238c781c4d46a508c13c",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "b4678702a8fed0d838be20c4d241aea0dcc9aff48c1cb69f7c31a496c7ef105b"
+  },
+  {
+   "path": "C++/Example6dofRobot/src/main.cpp",
+   "bytes": 24604,
+   "git_blob_sha": "acbc9f8a3102dff0e5f71feb3b4a85507a3d0e38",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "516037b5abff3dd30d8b12a6d1588fa57694246fb84fb9c1750c90d298a52ea4"
+  },
+  {
+   "path": "C++/Library/.gitignore",
+   "bytes": 112,
+   "git_blob_sha": "265b302dd44525fa588189aa16728238b58f27e5",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "84272e9dc93674162deb3c23039f1465a1f03904633f7385d800f5ba5700474c"
+  },
+  {
+   "path": "C++/Library/Makefile",
+   "bytes": 2106,
+   "git_blob_sha": "226a94506b05c8e96c5d6d9f81b86edfc36ba8bb",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "af4dfc39d857d64cee846ed7c44a31a1d0be7fc24af638a0881f5a460b29723e"
+  },
+  {
+   "path": "C++/Library/include/ServoProject.h",
+   "bytes": 10533,
+   "git_blob_sha": "b65ab3512e71342db44adeb0ef08f7e56324a9b4",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "66baceb0b6695cd6ab04a359a9fe3aff729e5cda7d3c5319b41fa0df6579eceb"
+  },
+  {
+   "path": "C++/Library/src/ServoProject.cpp",
+   "bytes": 28162,
+   "git_blob_sha": "c968127b1081d8fa5b60ff9089d29f8b4caf1c88",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "489f9a6ae8985da5bac9ab97d6d7959d9fa1ffdb3a5086b8fc105314cb55a3d6"
+  },
+  {
+   "path": "CadFiles/BootloaderProgrammer/20240324_134954.jpg",
+   "bytes": 7439204,
+   "git_blob_sha": "f32b4dff4a50a73c867732d2acc947c6759c0a09",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "1ec5871d7d8e640ec306f53a2ee72e3bba058f8bc06bae3dc6834becd548c811"
+  },
+  {
+   "path": "CadFiles/BootloaderProgrammer/readme.md",
+   "bytes": 704,
+   "git_blob_sha": "7094262c1566de638770c167a68995be0df8b544",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "3bfcdbcb065f257b8265e0d0891720b4ccbcebd160eacbf88b1a781f2add22c0"
+  },
+  {
+   "path": "CadFiles/BootloaderProgrammer/servoPCBProgrammer-Fillet.stl",
+   "bytes": 2836684,
+   "git_blob_sha": "1c02c73f975f16d48bbe3c6b004dcde573cf8084",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "143cf771ef5ff0f5b9b3461b50b2512ef1b5ea323d3b3d48cb6df5db38d953b9"
+  },
+  {
+   "path": "CadFiles/BootloaderProgrammer/servoPCBProgrammer.FCStd",
+   "bytes": 36003,
+   "git_blob_sha": "3c7c53c7dfe3c26c6df57b43de879aa6008c5c94",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "8e290f4731a216e346c2f1654366439b086754816dd95263ca9c924b9dc5b173"
+  },
+  {
+   "path": "CadFiles/MicroServoMG90S/baseBox.stl",
+   "bytes": 246084,
+   "git_blob_sha": "e1f84c97a16614c2106c761120918fa3b13b771f",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "1f6e05bbd515b12527e0a20170c6d4e65ce45b3f19a5fda099d13b738319b7ac"
+  },
+  {
+   "path": "CadFiles/MicroServoMG90S/baseBushings.stl",
+   "bytes": 50484,
+   "git_blob_sha": "c06341f048aaa9f0167dd8ecdfac719a3c661c0e",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "9f5cc2d54e2ccc30edf983f4f6c1011d3131329a22c7478130b615dd7574f06f"
+  },
+  {
+   "path": "CadFiles/MicroServoMG90S/encDisc.stl",
+   "bytes": 88484,
+   "git_blob_sha": "e4b4919eccaadeb686755bac4ca270508c3b1da4",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "43620aa1d79a7465f0676f67c0afaf5279bd1800f3ba43ac86b15ccbb5bcb9b4"
+  },
+  {
+   "path": "CadFiles/MicroServoMG90S/encDiscTruningMount.stl",
+   "bytes": 63284,
+   "git_blob_sha": "cbd689b88228ada76558e2cd4fae0ff2f186038c",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "8ac53fcfb58a06454ae4672cc5686416a80410136872e2287d21e797d77c5405"
+  },
+  {
+   "path": "CadFiles/MicroServoMG90S/microServoCadQuery.py",
+   "bytes": 17476,
+   "git_blob_sha": "7aa00ad70b04b87ae766ce48cb03131f2fb29c31",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "79e62f66db4c9e0295af6aede24bdb6108af9d6ad463c2a1193faec95ccd62d0"
+  },
+  {
+   "path": "CadFiles/MicroServoMG90S/prusaSlicer.3mf",
+   "bytes": 121867,
+   "git_blob_sha": "e6ff4cd82c41b3ee633dddb9f2b9c32aa7d27479",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "9bf07ac7481559ce66d81f974c90723185a22c6c44ba0228a1bec7c576a41a9f"
+  },
+  {
+   "path": "CadFiles/Robot/CompleteRobot.FCStd",
+   "bytes": 12209235,
+   "git_blob_sha": "9dfaaad7b89e451ecd38b852d634da9d62a56e3e",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "9dea3852235604e103b3132e72bbcb203cb5dace63b52fccb0c900a511df6ed8"
+  },
+  {
+   "path": "CadFiles/Robot/brushedServo.step",
+   "bytes": 897607,
+   "git_blob_sha": "194dead240ed3d2ee351600ed9a9df95f1ef72e7",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "b59b4c307bee45f525c98be4ad0e41b8527a94d45dc9719eb07e12b9b8721660"
+  },
+  {
+   "path": "CadFiles/Robot/brushedServoHorn.step",
+   "bytes": 145890,
+   "git_blob_sha": "3aba0affc9d2dfef156c54db2dde11efcacf9ffe",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "da4986a793936113a726bef098f3f5e0dfade0f53520fb26c9d5fde71661c13e"
+  },
+  {
+   "path": "CadFiles/Robot/microServo.step",
+   "bytes": 1101821,
+   "git_blob_sha": "13184cb70528efe9523ab61f15bd8b326b1b9c82",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "2087acb1d6c58f5f4cbff1270a9585a8fccb3a46dc272fa1ef265c1d85c47585"
+  },
+  {
+   "path": "CadFiles/Robot/robot2CadQuery.py",
+   "bytes": 85025,
+   "git_blob_sha": "2fd54bb2833020df76ab6e3a48bc5571ed263a58",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "0e645ccf41deb554bd93ce61768944690eb9266a263c63e97c85a51618199ffa"
+  },
+  {
+   "path": "CadFiles/Robot/stl/GripperBase.stl",
+   "bytes": 197984,
+   "git_blob_sha": "933391ded4a9f26bed668e83c6a13877635639c3",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "267e1c05e062b4dae9158c0fad1aca8dcdfab6be12e37b42a063dad72be5deba"
+  },
+  {
+   "path": "CadFiles/Robot/stl/GripperClip.stl",
+   "bytes": 14084,
+   "git_blob_sha": "f493fa2731775c8af3598d93608ad778ad93ad37",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "1c515952fc94da1d986b61968fb1265ea4b6d5b6c406e975885213cf424cc6b8"
+  },
+  {
+   "path": "CadFiles/Robot/stl/GripperFinger1.stl",
+   "bytes": 186384,
+   "git_blob_sha": "9fccdf2b8923e6188cc4ee9e43e153c3da8480e9",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "bdf5d095598666dca9de5578ba69b40a427a3529bf22656513b033ee54a02608"
+  },
+  {
+   "path": "CadFiles/Robot/stl/GripperFinger2.stl",
+   "bytes": 186384,
+   "git_blob_sha": "499cf2fa2c8a67e75af3204517b4e9eb3195caec",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "49b29f3adeabb09a5c3ba797a80e13c06512f4e29ac7d401e252134ed525ce20"
+  },
+  {
+   "path": "CadFiles/Robot/stl/GripperMount.stl",
+   "bytes": 156084,
+   "git_blob_sha": "41522828a8397d640fb93d96323ebb80afcecb19",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "32b4490c2c15b8ed521699627f660b4b05edfaea5d04c53774a543dd7644256c"
+  },
+  {
+   "path": "CadFiles/Robot/stl/ServoBigMagEnc.stl",
+   "bytes": 59584,
+   "git_blob_sha": "b82bb8d6f13a7ca64cead3bd164aaefc2d08dfba",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "581c9f2ad52efc8d48f859d035f3cc5e17f8994cb8c3fde5be75eec4edc3f2a3"
+  },
+  {
+   "path": "CadFiles/Robot/stl/ServoBigMagEncMagHold.stl",
+   "bytes": 16684,
+   "git_blob_sha": "d11e60529a78fb283d3b3f590ddb1c1bd1744e3c",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "381690f40170151601f0a0cd40972d9ca2596c1a5b9799326634ec29ce40375c"
+  },
+  {
+   "path": "CadFiles/Robot/stl/ServoBigMount.stl",
+   "bytes": 62684,
+   "git_blob_sha": "517c347eba07b011fdd06b48ad8b0c37f70cabda",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "98ddb8d86da150d8c99c98de6f63027d8d098bea05d7f91652ae60893bb171b7"
+  },
+  {
+   "path": "CadFiles/Robot/stl/ServoBigMountMirrored.stl",
+   "bytes": 62684,
+   "git_blob_sha": "06f82640acea4750dc90cedcacf153de324797a0",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "0744414bcfe897966527478f95b55a3e3d6ed585fd5efaa158f722d7dac93b14"
+  },
+  {
+   "path": "CadFiles/Robot/stl/midS2S3Cover.stl",
+   "bytes": 3684,
+   "git_blob_sha": "186edc77407638c94c44af68adc48734db26b4b4",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "894396f20dccab67352cb6c86d56d0c2590e998ef4235f32bd992c6bda35336b"
+  },
+  {
+   "path": "CadFiles/Robot/stl/s1Cover.stl",
+   "bytes": 3884,
+   "git_blob_sha": "a6f7c2cec0070ad15ed7f3b40f210c4409db9503",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "79a62738e9ab604e355a182d98bfd58d07ee0d1c3d5657ba11240ed6111d2f40"
+  },
+  {
+   "path": "CadFiles/Robot/stl/s3Cover.stl",
+   "bytes": 3884,
+   "git_blob_sha": "b1aa81ff96c6bed96d17e51039704c5e61d5f8c1",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "847a991563f466503042b9c58c07a399d3f9c3bc8dc197f06fcbcabfaec31b5e"
+  },
+  {
+   "path": "CadFiles/Robot/stl/s4Bushing.stl",
+   "bytes": 23284,
+   "git_blob_sha": "d735b8cfe83f0c4aa65bd03993621ec6a5824f2f",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "18b1a29563e82cba91ee628c0025b6a017f664c0dcc0c77ad5287eba310e9183"
+  },
+  {
+   "path": "CadFiles/Robot/stl/s4Cover.stl",
+   "bytes": 7284,
+   "git_blob_sha": "9bec172dff08ee2289816d1100300724e03b5fce",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "679fe19a660e1b7a53ba8849d4da754f45a2608e4ede9d72ee027be3ae89693a"
+  },
+  {
+   "path": "CadFiles/Robot/stl/s4Mount.stl",
+   "bytes": 276784,
+   "git_blob_sha": "4e52230d449b487a61866415caf6cbd69d94e44c",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "4c4a8fe64c851cf28e3ae7cf72d610fc1abd6a377890e5b01972c82d3a11d157"
+  },
+  {
+   "path": "CadFiles/Robot/stl/s5Bushing.stl",
+   "bytes": 23284,
+   "git_blob_sha": "aaae74760eadacf48bfa3ff99bcecb1127081eab",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "388fe3b2762c3d49997d5d0a830fe10e243b1c79df50eb22f662a517dcd01d98"
+  },
+  {
+   "path": "CadFiles/Robot/stl/s5Cover.stl",
+   "bytes": 43784,
+   "git_blob_sha": "e623155845e63774fb5bde5a4d50372e206ff542",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "55c3964ca34c7fb0eb9c12f98a7f9a221d798813f502d151764fe55ec98beabb"
+  },
+  {
+   "path": "CadFiles/Robot/stl/s5CoverP2.stl",
+   "bytes": 3884,
+   "git_blob_sha": "d909f53332a2670930e6ac46838daf12d7396d8a",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "a399a5e6fb49f9fdfc50ab32ce6866bf60a5311eae43f7c334f30c6273f32d69"
+  },
+  {
+   "path": "CadFiles/Robot/stl/s5Mount.stl",
+   "bytes": 785084,
+   "git_blob_sha": "370127ea4783961b8bbfcfa755e7cf31d2cbfcda",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "9866f8753ad9de71ddd1dd2afc64394d1a32b41f6f8369cf3471594a7b5c813e"
+  },
+  {
+   "path": "CadFiles/Robot/stl/s6Bushing.stl",
+   "bytes": 24284,
+   "git_blob_sha": "7e82e73953c1e0d08b27adc4efb2ac8c77c991c0",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "3cf37e49339967df9b8522e5085b036a9abadfed7f80699aa170bf3a921d42cd"
+  },
+  {
+   "path": "CadFiles/Robot/stl/s6Cover.stl",
+   "bytes": 43584,
+   "git_blob_sha": "795d46b27a78e797f3df0506c81d860dc8831b07",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "461e2728dc52ec49ed9b8734fad74f3d43592f78d52f43acfda0ec755eceab0d"
+  },
+  {
+   "path": "CadFiles/Robot/stl/s6Mount.stl",
+   "bytes": 799784,
+   "git_blob_sha": "67ef7cdc6c9ecec262245d0983109a48c87dacec",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "be3015ba18800d40b711bdb44330229b4ca3a0357edb0c4a42bccdfb4c47c92b"
+  },
+  {
+   "path": "CadFiles/ServoDS3225/encDisc.stl",
+   "bytes": 82884,
+   "git_blob_sha": "84ebbee91455e2a2d5adfd5c8eacb587ae6006eb",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "19dafaac97186bb5d69eaa9fc6f1f215fd8fd016c8f44c2267c8f27ac1634366"
+  },
+  {
+   "path": "CadFiles/ServoDS3225/encDiscTruningMount.stl",
+   "bytes": 57384,
+   "git_blob_sha": "908a59787f38c8ee17d11da52f1ea857523dc117",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "afe6aa600ff9e192712b141153228fad14517f2668b1503c92d52b6a5f3af2a5"
+  },
+  {
+   "path": "CadFiles/ServoDS3225/gearLidBottom.stl",
+   "bytes": 625284,
+   "git_blob_sha": "3589c959839b3776091759dbedd6dc7a4510efda",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "7ba9e47af8f879fc8192a7c163c14dde24c00f58285ee6a3a45462aa50875db5"
+  },
+  {
+   "path": "CadFiles/ServoDS3225/gearLidTop.stl",
+   "bytes": 805384,
+   "git_blob_sha": "4e52573a8f26061ce984c95d0ed74ec350b3f1a4",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "829f17b63d1ebeb5a80c96849f1c43f9eba1fab3684b88c2b6f2d297f67faee9"
+  },
+  {
+   "path": "CadFiles/ServoDS3225/optSensorHolder.stl",
+   "bytes": 50784,
+   "git_blob_sha": "61234e0493ec8c823bf41b4bdc9b8b1e472b5c20",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "dd849afdfb9e22b62bc272e15e44c3378fbd6ad5b37896f947c6cab7c30cb1d6"
+  },
+  {
+   "path": "CadFiles/ServoDS3225/pcbMount.stl",
+   "bytes": 1544184,
+   "git_blob_sha": "c92f8bf3ccf5bf0ea06208a07be4ecd1ce277cc1",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "bd5d1206d5d2658c4765158127bc3b7822efc9ebc64ee30047236ee729abe52f"
+  },
+  {
+   "path": "CadFiles/ServoDS3225/prusaSlicer.3mf",
+   "bytes": 781241,
+   "git_blob_sha": "af3357f5f2b0ed4981d330da6d44666918bee859",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "bdf246837b6de6341c3c2390ee6d0c7c245894fd18cc9d3c2d7cf2ebd83f816a"
+  },
+  {
+   "path": "CadFiles/ServoDS3225/servoCadQuery.py",
+   "bytes": 19441,
+   "git_blob_sha": "8bc0d135ae4536e0407e0c4549635ffcdb7124bd",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "59575a77e6802ff987b693612c82aaa9c42d5d59b1ef9a3f9e4c5911b772b84e"
+  },
+  {
+   "path": "CadFiles/legacy/MicroServo/MicroServoAssembly.FCStd",
+   "bytes": 833561,
+   "git_blob_sha": "cf27113d506544b24e646abe792f3b5f8cb5eab8",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "3908b17a20e1f3bd44486e1a1c91abb2565cac914ccfba3d617248d5ecf3b446"
+  },
+  {
+   "path": "CadFiles/legacy/MicroServo/OpticalEncoderWheelDimensions.png",
+   "bytes": 35273,
+   "git_blob_sha": "cfcd6edd698b348e011ae3c01efdf4bdfa80df9a",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "0a60dfc5c34d6fe693e8afe28089783088b198d1a5b954195dfc6b2546315214"
+  },
+  {
+   "path": "CadFiles/legacy/MicroServo/stl/OpticalEncoderSensorMount.stl",
+   "bytes": 48484,
+   "git_blob_sha": "982725e928cb62c62b4a4624ae000cce01a4e533",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "e5042216dfffc1f92f0610f8a36e9a6dae41cac6a9a4e4b639c152be9026c69f"
+  },
+  {
+   "path": "CadFiles/legacy/ServoBrushed/PrusaMiniPrintProject.3mf",
+   "bytes": 355017,
+   "git_blob_sha": "898b102e6f28695e31836ceea1ee0912caa71ed1",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "5bd1d139c84c72862b9a7f07ef241f1496c2a47e25f27575acb3c28e02a9d61c"
+  },
+  {
+   "path": "CadFiles/legacy/ServoBrushed/backCover.FCStd",
+   "bytes": 952067,
+   "git_blob_sha": "96a2eb839db3d8dcdf96ee40753e42dc76d4c426",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "323fbe814983550ed589797bf725e67182ecf83c6be33ae5f1926489b2a8adf2"
+  },
+  {
+   "path": "CadFiles/legacy/ServoBrushed/motor.FCStd",
+   "bytes": 827319,
+   "git_blob_sha": "c27452f4d76aaec2e862db88c22dca67246efe06",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "5088ccc7bcd55b6e05fb27c7a0bb8b580b3060d372e18c723b8a73482862c202"
+  },
+  {
+   "path": "CadFiles/legacy/ServoBrushed/stl/EncDiscBlack.stl",
+   "bytes": 13884,
+   "git_blob_sha": "8be45238c49cd51df0c8e1dd2129d8908e63086f",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "57ab87158d099f049faeb47533374e5cf994efa62c6f91b01a392eff079ee508"
+  },
+  {
+   "path": "CadFiles/legacy/ServoBrushed/stl/EncDiscWhite.stl",
+   "bytes": 55984,
+   "git_blob_sha": "b8b4d99ad2797f19007a874d9f1789ee8f78241c",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "ec18269d80b444cc85e90ddd2c51735b178aea1ef34030ccb86fdb7c42c87b41"
+  },
+  {
+   "path": "CadFiles/legacy/ServoBrushed/stl/backCover.stl",
+   "bytes": 1231484,
+   "git_blob_sha": "308a4a261c1512d1b4af5336bfa57b2cf35f21b0",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "05fac0b66cb9755d6ae7e3b67a0fd48323c18a0e3b6015e15e0fd6397dec655a"
+  },
+  {
+   "path": "CadFiles/legacy/ServoBrushed/stl/backCoverTransparent.stl",
+   "bytes": 82484,
+   "git_blob_sha": "8380cba254a64f37ce418db3425a7202d958b3ae",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "0473d31491ab5c6ce84c59884a715efe556ce6ff05c65bbcc71238078255f210"
+  },
+  {
+   "path": "CadFiles/legacy/ServoBrushed/stl/motorLid.stl",
+   "bytes": 69184,
+   "git_blob_sha": "2d4f2bbe179cb63961e1c4c5cfdddedaca332d5a",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "078a79260bedce8c4429556701f183a8d3407cdc19bf72d9bac0fcb3970a476f"
+  },
+  {
+   "path": "CadFiles/legacy/ServoCoreless/OpticalEncoderWheelDimensions.png",
+   "bytes": 34260,
+   "git_blob_sha": "348eb0abf62760dc02fa3ef94915017d37cbf307",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "62f52b8c9b3f824d1d33383b459b6a432433eec359c54433a63e8c71aa070e50"
+  },
+  {
+   "path": "CadFiles/legacy/ServoCoreless/motorLid.FCStd",
+   "bytes": 216945,
+   "git_blob_sha": "88c9660141eecf437cbfe7298ca5fc7f08096923",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "5129736a980bd322bfd47ef17f287e343de06c9d192e5e8066bc6b980727bd22"
+  },
+  {
+   "path": "CadFiles/legacy/ServoCoreless/pcbMount.FCStd",
+   "bytes": 486274,
+   "git_blob_sha": "ea5cbc178adf3cb480ec0e71486c87baaa260d72",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "39580bfa0996bb1ee32fdd1bffac9313df8627f7d5fd724cf0a5fcb6444f21c6"
+  },
+  {
+   "path": "CadFiles/legacy/ServoCoreless/stl/motorLid.stl",
+   "bytes": 42184,
+   "git_blob_sha": "76e0683773dd2ebdf7a6e81cccda065c567d31ba",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "5317e3fb2439c8ea5c4044673bedd01e107da4868c52d2cb9432d104d03a7bc5"
+  },
+  {
+   "path": "CadFiles/legacy/ServoCoreless/stl/pcbMount-part1.stl",
+   "bytes": 22784,
+   "git_blob_sha": "3f1b28def1975ab74978148427d139209394e9b0",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "76f385d3a49e03cc19a92fc584f4cf6c6894040c3c32eb7e3e96d69f63b8de5c"
+  },
+  {
+   "path": "CadFiles/legacy/ServoCoreless/stl/pcbMount-part2.stl",
+   "bytes": 23684,
+   "git_blob_sha": "14cc73a1ab3ee8d420e4fb94d51c8e7f76aa4501",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "10c292488ba8c8799a29389db023c5ed6fc994275fde22664886c9ef5ded5115"
+  },
+  {
+   "path": "CadFiles/legacy/ServoCoreless/stl/pcbMount-part3.stl",
+   "bytes": 29384,
+   "git_blob_sha": "d5ca87d153346271ece3e819bcbe74260ff8cb15",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "ada96093a863e7efdd054a5e30f4b37d066d110fc7ee32623b4c192c7b5413d2"
+  },
+  {
+   "path": "CadFiles/legacy/ServoCoreless/stl/pcbMount-part4.stl",
+   "bytes": 22784,
+   "git_blob_sha": "23a43e0389d95546d5f3dadaf7200d1437ba0cd8",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "45e76adc3ccdb32ed45cdb73a1f5704cece8fe27fbd3fffae1af5f44f73f336f"
+  },
+  {
+   "path": "CadFiles/legacy/ServoCoreless/stl/uMagEnc-part1.stl",
+   "bytes": 24084,
+   "git_blob_sha": "ead862dd9c1bf86e4e0ef51e7be74b4ac8c5be51",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "7060a3e9c6295497717010aa2c398b459d8131afcbd8eb520e461020387a32fb"
+  },
+  {
+   "path": "CadFiles/legacy/ServoCoreless/stl/uMagEnc-part2.stl",
+   "bytes": 60284,
+   "git_blob_sha": "e7efff6594a187cb0527474a0a3680ff5a564956",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "d5f9b8334ac1df4bfa9006601b78d83e51ca9ab0d5cd6823ff37f50a233db1bb"
+  },
+  {
+   "path": "CadFiles/legacy/ServoCoreless/uMagEnc.FCStd",
+   "bytes": 373864,
+   "git_blob_sha": "9ecf0452a33b762e267d9d97fb1268bbdd4e970d",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "7f8591f4fbff7384df34fd23d59e7113d453bfb07957d063c20578f112bf3c62"
+  },
+  {
+   "path": "Doc/BuildInstructionsMicroServoMG90S.md",
+   "bytes": 7221,
+   "git_blob_sha": "ba3df6f709a23aad34b1ec530c7a8ae0236c2de7",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "7b383dce2d0d90336671b9fc288324c321063c3ffcb9d935f3a4d63eeb31af06"
+  },
+  {
+   "path": "Doc/BuildInstructionsServoDS3225.md",
+   "bytes": 7642,
+   "git_blob_sha": "52eef46a068bbba93b3d17b9972ffcd76a681d86",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "10cf6cae47d3cd16a905c9ce2f7a7d444dfd8e43f714e0e8d6e08e19be6e5805"
+  },
+  {
+   "path": "Doc/BurnBootloaderUsingStlinkv2OnWindows.md",
+   "bytes": 843,
+   "git_blob_sha": "f88d746ffb8065577accc4ca02874dc7d9165f5e",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "003c409d4f13e774ca363204b239887ef845047c8cc1dcc6840009c3f05a34e3"
+  },
+  {
+   "path": "Doc/Dependencies.md",
+   "bytes": 660,
+   "git_blob_sha": "72895c4b22b5ba285cb1549308d5906e3b594710",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "61315e1685c502a5eafa1ccc6e4910126f936cf6dd9b96c927a002927c2e3f49"
+  },
+  {
+   "path": "Doc/PartListForRobotAndGripper.md",
+   "bytes": 770,
+   "git_blob_sha": "15dfdb770a2360fbbec2a6aa017732d269bddaf9",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "c5ef4728c69496ce6145768fde87174d0e69991606ac3b3ddeb35889735de60e"
+  },
+  {
+   "path": "Doc/Theory.md",
+   "bytes": 8542,
+   "git_blob_sha": "600dbead7551a06aeb76d5e05ca7dcbc6181c53c",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "85d744dafdf0a21f36fe8c80b8859c8838611421168c41b0d756a47dd8e74903"
+  },
+  {
+   "path": "Doc/legacy/BuildInstructionsBrushedServo.md",
+   "bytes": 412,
+   "git_blob_sha": "b3fda2939bca424bc1a2b9a674c4ed393352d28e",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "0b4d4a3e812acccb89b0d2047e6c56280057cc20f455e972076a95162df6c348"
+  },
+  {
+   "path": "Doc/legacy/BuildInstructionsCorelessServo.md",
+   "bytes": 3123,
+   "git_blob_sha": "ea1c5437707b65bf382b018a106c9eefbcc485b1",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "cb6a5be26c1a7bed7b64c6b9d0d66b7cb17ec1ef2642153c4e4a07940ee0cd1d"
+  },
+  {
+   "path": "Doc/legacy/BuildInstructionsMicroServo.md",
+   "bytes": 5057,
+   "git_blob_sha": "73af5260b3000d6abf568fc2de7b467b70a46fea",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "8c7c86d1cd9136d85c7f511027178e9338b3944b2709ba59c453c66596facffe"
+  },
+  {
+   "path": "Doc/readmeResources/ControlLoop1.png",
+   "bytes": 17194,
+   "git_blob_sha": "71d801cf9e716a8f2a924a1d795ee1befd369efa",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "9a9d7041867d377f827f7989699167b9f02afe11135d665b0e3959afa6f35412"
+  },
+  {
+   "path": "Doc/readmeResources/ControlLoop1.svg",
+   "bytes": 16038,
+   "git_blob_sha": "f8a7ff7cff726d318315ddd7f4e484bff1b78c4a",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "4e4c0e6d8487b8be59649f5ff534f25be217d0ce2ec37f9663ed54b964f1fe94"
+  },
+  {
+   "path": "Doc/readmeResources/ControlLoop2.png",
+   "bytes": 31661,
+   "git_blob_sha": "b66ce5061c14f9981630030f8ff3cb50c229baba",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "602ca9bd7915c7528ce59964644d592b6b7bb6351612dbeb902e031bb282501b"
+  },
+  {
+   "path": "Doc/readmeResources/ControlLoop2.svg",
+   "bytes": 46506,
+   "git_blob_sha": "4915d8c67dc4c385c2c52be03f9050701903e1d5",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "47820a62ec946646ec60fbbc49a8c6320d788c8096c45c61ff8fc99ce443bcbf"
+  },
+  {
+   "path": "Doc/readmeResources/FullControlLoop.png",
+   "bytes": 54196,
+   "git_blob_sha": "d499d5344f32c1894927d62fcf063aa9a491c7af",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "b7a265a4cffc8a4a35a3efa801980b6f2b4f3ae734d548a26e970f171c182d36"
+  },
+  {
+   "path": "Doc/readmeResources/FullControlLoop.svg",
+   "bytes": 90039,
+   "git_blob_sha": "a55a5cdfdd76fae41dc52e95b8b444dccd900d4d",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "9f96af9f7410998c525b08ad66603ee0819c32ab771c91c661a1d18d2ed3139c"
+  },
+  {
+   "path": "Doc/readmeResources/MicroServoMG90S/vlcsnap-2024-03-17-20h24m58s866.png",
+   "bytes": 299921,
+   "git_blob_sha": "5964e899bbbf713bf5a0c476f534b6c86dd65f74",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "db840b33bc6ba548e45958d9be1922f23b959b8bc53bb656fecb0d5b63c25e89"
+  },
+  {
+   "path": "Doc/readmeResources/MicroServoMG90S/vlcsnap-2024-03-17-20h26m22s682.png",
+   "bytes": 757742,
+   "git_blob_sha": "ed1fa74bdbae40c48b77ae50590b1540973b8a2b",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "2e139b2620bf94ffe83f67bf2be17b6a5797b48a0e8a6a756e33273c36f6e6bd"
+  },
+  {
+   "path": "Doc/readmeResources/MicroServoMG90S/vlcsnap-2024-03-17-20h27m45s147.png",
+   "bytes": 731552,
+   "git_blob_sha": "60a28e29abde02db17841cc31e0acf3b4efc6323",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "7fc60a35bba64837ce708190d44218fcbd53a243cf63a50cf035a45c682b45d3"
+  },
+  {
+   "path": "Doc/readmeResources/MicroServoMG90S/vlcsnap-2024-03-17-21h21m35s137.png",
+   "bytes": 629822,
+   "git_blob_sha": "89d76b9deda96c6560f2a3e95797b44e52d073f6",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "4d21c105f1966231b74765d0f07b78c06346cbb04c0ec037a84b7e9824e630a1"
+  },
+  {
+   "path": "Doc/readmeResources/MicroServoMG90S/vlcsnap-2024-03-17-21h22m09s687.png",
+   "bytes": 775079,
+   "git_blob_sha": "f6da73374666db564837ea48a92876e1514bb2b8",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "efbf9d89ae3afa9dc246640a8bcc12ffc4a3d25bea13929dc37fe66560fc8002"
+  },
+  {
+   "path": "Doc/readmeResources/MicroServoMG90S/vlcsnap-2024-03-17-21h23m30s953.png",
+   "bytes": 757967,
+   "git_blob_sha": "e5382cfd3da57265b5f402b4aa54c12e79c51eb1",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "83bc590c844c277532daf38d2d3f06c057d9f0695e654cce8e28192b4a322aec"
+  },
+  {
+   "path": "Doc/readmeResources/MicroServoMG90S/vlcsnap-2024-03-17-21h26m01s175.png",
+   "bytes": 447049,
+   "git_blob_sha": "d40cbc9e162b4191d630dfcfc4dc0023a766d0e7",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "166beb56225a32ff29826066d47963f30bda86fe588751076a33913505be6f1a"
+  },
+  {
+   "path": "Doc/readmeResources/MicroServoMG90S/vlcsnap-2024-03-17-21h27m25s869.png",
+   "bytes": 428467,
+   "git_blob_sha": "52cc0893a9d67bbb913e883833ef875b071676e2",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "b2685a976c38c5cc9adfb9903da664a86f0ab240b295fcbfcc5bf3cf37835d99"
+  },
+  {
+   "path": "Doc/readmeResources/MicroServoMG90S/vlcsnap-2024-03-17-21h27m32s682.png",
+   "bytes": 707479,
+   "git_blob_sha": "2b857a170fbdf395441b0db28c559aa036c0d496",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "4ca4db2acb9e4f5362743c0be26bfa91e8fdb39243520b472a188ef049cd9e32"
+  },
+  {
+   "path": "Doc/readmeResources/MicroServoMG90S/vlcsnap-2024-03-17-21h27m50s789.png",
+   "bytes": 639154,
+   "git_blob_sha": "53337dbc47d6765020aa680fd9dab27d5c8b547c",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "1a5d7a59571372fb58c6fc8df4bb50175e7095b12ebcf60420c07533f07d8813"
+  },
+  {
+   "path": "Doc/readmeResources/MicroServoMG90S/vlcsnap-2024-03-17-21h29m07s946.png",
+   "bytes": 772723,
+   "git_blob_sha": "9538a07c7b4e297a853621dbdbd1fa361248aefb",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "55187b91d822556eb98eac60f884e1d18605a1cf5cc9af5204a98dbc87c73247"
+  },
+  {
+   "path": "Doc/readmeResources/MicroServoMG90S/vlcsnap-2024-03-17-21h32m08s966.png",
+   "bytes": 778235,
+   "git_blob_sha": "5f8c9db4abb10e8c1301c4b1ae6f01d3dfe3491b",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "8f0311f018d21305e8bfedf3d248b8fe0a89c1f891302338cd55c78154f929e9"
+  },
+  {
+   "path": "Doc/readmeResources/MicroServoMG90S/vlcsnap-2024-03-17-21h33m13s877.png",
+   "bytes": 1099236,
+   "git_blob_sha": "51bd33fc274e7cbea34688ac84db816f6e19c234",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "4524f9b2ebf6b9db7b956f67f5ace5d4ba6e32a6653d4fc821add749f17bda16"
+  },
+  {
+   "path": "Doc/readmeResources/MicroServoMG90S/vlcsnap-2024-03-17-21h33m52s353.png",
+   "bytes": 622260,
+   "git_blob_sha": "9f7029bd3766ece697fd9b9de88a1c828833520f",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "59f24a3af8f9d62a6c9d334e4d1e3b5b17d9b3ba8e31270adf117356ddd912f3"
+  },
+  {
+   "path": "Doc/readmeResources/MicroServoMG90S/vlcsnap-2024-03-17-21h37m47s119.png",
+   "bytes": 719102,
+   "git_blob_sha": "ac57a38c8c04cca80b8429e0289663b61641847a",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "da5789494ba62529313b96e78b02b542c244e2b46985511d125119bcc39004c8"
+  },
+  {
+   "path": "Doc/readmeResources/MicroServoMG90S/vlcsnap-2024-03-17-21h40m17s274.png",
+   "bytes": 742691,
+   "git_blob_sha": "ff720c46b73c6e9ac842d248c2fbef11dfb73a1a",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "698894ae98c4a092b6abf93c29b34ae7cf12fd3237964a1b4952b9cd4b5dd58d"
+  },
+  {
+   "path": "Doc/readmeResources/MicroServoMG90S/vlcsnap-2024-03-17-21h44m28s268.png",
+   "bytes": 672407,
+   "git_blob_sha": "ed49b9aa40d7ffde44e99ebeb4a819054d8fc50b",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "a76f2cf9a537ef72668389aafc1c8de480278748e619dde97c45caa5f8880826"
+  },
+  {
+   "path": "Doc/readmeResources/MicroServoMG90S/vlcsnap-2024-03-17-21h46m21s953.png",
+   "bytes": 913843,
+   "git_blob_sha": "e807b1d6e09062bd9e3cd5ca4af489520e5ee3fd",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "67eb786716a0dd6eaf8cde309be0d71addc5525075c153d6f6bb0c08febd1147"
+  },
+  {
+   "path": "Doc/readmeResources/MicroServoMG90S/vlcsnap-2024-03-17-21h47m58s058.png",
+   "bytes": 911250,
+   "git_blob_sha": "5b9d055193807b7879ba6d1481ec57918b10362e",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "cdf18445b2b94b1e08f0d642ea5f8f90b2f7e2a7d3f7caba3646beae369f1dd3"
+  },
+  {
+   "path": "Doc/readmeResources/MicroServoMG90S/vlcsnap-2024-03-17-21h49m10s475.png",
+   "bytes": 785355,
+   "git_blob_sha": "1ab99dfb0f2d44b423d7ebe3e26ad2cffd7d6f7a",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "3e7bc25783d455be3ca89f1cb0a359d683a5d74dde72eaf4f8d3bedfa5df7893"
+  },
+  {
+   "path": "Doc/readmeResources/ServoDS3225/vlcsnap-2024-03-17-13h57m31s735.png",
+   "bytes": 492237,
+   "git_blob_sha": "07c4fef6c402ccfbd1a13989bd651b91f8100171",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "28c4101206ad19ad7f5130216514275f9a27ce4cf1e256158d3866c023c0ee4f"
+  },
+  {
+   "path": "Doc/readmeResources/ServoDS3225/vlcsnap-2024-03-17-13h59m28s296.png",
+   "bytes": 915511,
+   "git_blob_sha": "b67fa6c28b39adfc7abaf6e6ba634112125f03d0",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "2b8370cdfa586b29bbcd526b29ca82eb4ed5ac7bdb5416f82c106327b9191319"
+  },
+  {
+   "path": "Doc/readmeResources/ServoDS3225/vlcsnap-2024-03-17-14h02m07s356.png",
+   "bytes": 892482,
+   "git_blob_sha": "aedd79cf2eb8f00303e9ff4f5380f022824da7a2",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "437e17a1299420f24f56a1ecea52068267150c4c6def59a6461ba3ec75fb4a71"
+  },
+  {
+   "path": "Doc/readmeResources/ServoDS3225/vlcsnap-2024-03-17-14h03m29s228.png",
+   "bytes": 885019,
+   "git_blob_sha": "d5b5e3b7414cbe7bc58d19eb294ce038a8001e5d",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "f3eab71b2169865b25d732d15b726073c7653497458ab1cf04d1fc58a222b3ea"
+  },
+  {
+   "path": "Doc/readmeResources/ServoDS3225/vlcsnap-2024-03-17-14h04m26s735.png",
+   "bytes": 832589,
+   "git_blob_sha": "381391bb2dc0b3c7c24d6d7746a39e88ddc064f5",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "7c4eec91543bd96f7a1eaeb47ae5bca7080bb09d986f3335dc549d98b711cac3"
+  },
+  {
+   "path": "Doc/readmeResources/ServoDS3225/vlcsnap-2024-03-17-14h07m40s843.png",
+   "bytes": 608694,
+   "git_blob_sha": "1f126f84b0566f647640ec56370ba20c2975f8a8",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "29d976f111c0c4b1a1c13924486b3f414e333666ef5e77cea4d10b3ebb80b57e"
+  },
+  {
+   "path": "Doc/readmeResources/ServoDS3225/vlcsnap-2024-03-17-14h10m10s171.png",
+   "bytes": 575147,
+   "git_blob_sha": "37af580d9b0ceb0cd32f6dc3a8808c0b20f0952f",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "2b6abf7090b64562f33d8071d1ad69f5c7fe0a977d5807a5846dd6a84742ae44"
+  },
+  {
+   "path": "Doc/readmeResources/ServoDS3225/vlcsnap-2024-03-17-14h14m38s165.png",
+   "bytes": 763304,
+   "git_blob_sha": "a3afd24eb0c1eda05a389bdf1541b089afb2d57e",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "d0ddbb8a21736c0b61bafbbafa3a681c0bd88a9b6526854ab68b0e037ea8f8e6"
+  },
+  {
+   "path": "Doc/readmeResources/ServoDS3225/vlcsnap-2024-03-17-14h16m00s406.png",
+   "bytes": 491805,
+   "git_blob_sha": "fb8c470f1f3def47f14fcbaae94be1b4bc3c6e1a",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "742aa4d1099aeaca57881838e1c90c53307e4b7c68d44ac6ecd5c6bccf517375"
+  },
+  {
+   "path": "Doc/readmeResources/ServoDS3225/vlcsnap-2024-03-17-14h16m10s437.png",
+   "bytes": 683067,
+   "git_blob_sha": "836e80ba78a86063a8354259d62d30a484b0a838",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "ede75db8dabfc76c6a1685ec63ee495cd851510f0dc0cd03e32e586c6d8cbf63"
+  },
+  {
+   "path": "Doc/readmeResources/ServoDS3225/vlcsnap-2024-03-17-14h16m48s955.png",
+   "bytes": 591254,
+   "git_blob_sha": "9e00a0821cbe97bb9712a533b42427923e67ec71",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "3ab3bec78c07b04406090945c023a61e212bcd5418aafaca23495ab8385b441d"
+  },
+  {
+   "path": "Doc/readmeResources/ServoDS3225/vlcsnap-2024-03-17-14h17m42s497.png",
+   "bytes": 713616,
+   "git_blob_sha": "2711db6f997bf35f96dfcb3519a2bed0856ea263",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "088b5575467aaec940bc4037265f8c14ec8076ae3a6b983c52eb404cae7aedc2"
+  },
+  {
+   "path": "Doc/readmeResources/ServoDS3225/vlcsnap-2024-03-17-14h21m31s828.png",
+   "bytes": 393010,
+   "git_blob_sha": "bdcf20ddced9e2034458be2a2a9d3d239abaf49a",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "a8b072d53f5662dad960a3f43fed4fcecd90a3c16723c3557ad1ed0bd7ef4d1a"
+  },
+  {
+   "path": "Doc/readmeResources/ServoDS3225/vlcsnap-2024-03-17-14h26m21s087.png",
+   "bytes": 679275,
+   "git_blob_sha": "ed2896044486b1466866a4a6f4daaad0fc7c9847",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "d439b97b99dd48d25d6b093d11971718a40aa759ba0ad634e280b7c75df267be"
+  },
+  {
+   "path": "Doc/readmeResources/ServoDS3225/vlcsnap-2024-03-17-14h30m35s971.png",
+   "bytes": 808050,
+   "git_blob_sha": "ba0e292b25a849aa26b5cb17ecfa7b9bd555c8c6",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "71955e00c2191623ed24f76adb12c67105bdc80a87113d37e178b11d17018a77"
+  },
+  {
+   "path": "Doc/readmeResources/ServoDS3225/vlcsnap-2024-03-17-14h35m39s072.png",
+   "bytes": 880880,
+   "git_blob_sha": "645b96239477cd12f5a8da490614ecc8cff2f5e1",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "3047694f23a64e1c07fb84c452e9ae7938aedd44174ac2071f00bb51f2a0e544"
+  },
+  {
+   "path": "Doc/readmeResources/ServoDS3225/vlcsnap-2024-03-17-14h37m03s713.png",
+   "bytes": 796579,
+   "git_blob_sha": "d64cf50dd7ca6c574e7a0c23aa47dc3e3856c842",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "ba9b0eaec5c8b3ede11f3a20876a52b30f65f51d3ce53e7b446269cbca6b704b"
+  },
+  {
+   "path": "Doc/readmeResources/ServoDS3225/vlcsnap-2024-03-17-14h39m37s266.png",
+   "bytes": 881299,
+   "git_blob_sha": "e4541560eb2e5071738a2baf9b0e11fe36edf007",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "dd823ea9e43b908a574330f3347c6d00a405ad8bf10fe8223ae32f9516df402e"
+  },
+  {
+   "path": "Doc/readmeResources/ServoDS3225/vlcsnap-2024-03-17-14h41m09s515.png",
+   "bytes": 487767,
+   "git_blob_sha": "d1fb073c2472e13a26594115bfc1a139e60e83e1",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "091af9dd4612e015195f5cc4826aede6a9f3269350f69d4fd505842394533ad2"
+  },
+  {
+   "path": "Doc/readmeResources/ServoDS3225/vlcsnap-2024-03-17-14h42m46s404.png",
+   "bytes": 642113,
+   "git_blob_sha": "1e00c9974c38f3eb1c4ed2084b677db1484ef475",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "c70904a182e9facbd8dfb5bef6146f9b29d1e0a6095e57cd05fa6c7d627abebb"
+  },
+  {
+   "path": "Doc/readmeResources/ServoDS3225/vlcsnap-2024-03-17-14h43m30s998.png",
+   "bytes": 641262,
+   "git_blob_sha": "5b4f01346cb36e1abe9ab1527e46a895c38547e7",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "443d62473a6a441732f27b4705a6cdce2da01719ec66823444a8efbe14e6f0c2"
+  },
+  {
+   "path": "Doc/readmeResources/ServoDS3225/vlcsnap-2024-03-17-14h44m02s886.png",
+   "bytes": 748287,
+   "git_blob_sha": "eb842f66f22a5320521587bf7246083f983b2106",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "55c43e800ffe2fd5d808afbb0ebceeac13491eefbcd5502767591a5a2c276ed8"
+  },
+  {
+   "path": "Doc/readmeResources/ServoDS3225/vlcsnap-2024-03-17-14h49m06s877.png",
+   "bytes": 651147,
+   "git_blob_sha": "7c5d0c7f3ff187f7247b80181c32ee860d03bc19",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "24923629b1df93b3fd0df22da26ae60166c6c4791f014fc8597529d26a6c7c3a"
+  },
+  {
+   "path": "Doc/readmeResources/UartBusPlain.svg",
+   "bytes": 62914,
+   "git_blob_sha": "337b92bb597c5354e7d8bb9e02add3971e03dabb",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "9da3826bc8e53f0f0c180bf77922ce903d3e2419c43f52c11fbb48392e8d21dd"
+  },
+  {
+   "path": "Doc/readmeResources/arduinoSetup/step1.png",
+   "bytes": 83437,
+   "git_blob_sha": "7f7e0c990a63ed03aa604df639197b3c315cd3be",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "8e460f69f56bd8a305dc6e963b643a8bbf509e74e9fd5b511ff5953cc488533a"
+  },
+  {
+   "path": "Doc/readmeResources/arduinoSetup/step2.png",
+   "bytes": 41122,
+   "git_blob_sha": "2df3b2aaa3636e1f6d6eb096f0aebe4e2394920b",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "7084fa4c2ba617137f2290d245e91e6f06abf58a5d2f4105c99d894004b10727"
+  },
+  {
+   "path": "Doc/readmeResources/arduinoSetup/step3.png",
+   "bytes": 108893,
+   "git_blob_sha": "7448c035d82bd11036677418c627061c2297757b",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "bf73927d391d0ab14fbba1163aa02ee958f310fa69d6a2dbf6862476f01ed348"
+  },
+  {
+   "path": "Doc/readmeResources/arduinoSetup/step4.png",
+   "bytes": 108189,
+   "git_blob_sha": "83edf8a4d938915ed8372af80e6e5b1514527090",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "dfb3983e3b4120efc2b064d5c7204400506acefb4c5512e5fb55e94fcac0a2e3"
+  },
+  {
+   "path": "Doc/readmeResources/arduinoSetup/step5.png",
+   "bytes": 125405,
+   "git_blob_sha": "19f56d6c271fcb28e146adabcd4438d09dacf731",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "edf78c2cffa569b76ca88868a8d0523e22e49a510d9668a53aae4468790b8df4"
+  },
+  {
+   "path": "Doc/readmeResources/arduinoSetup/step6.png",
+   "bytes": 99116,
+   "git_blob_sha": "1e5f6afcee5e2268074c636159ba86f33f4816f5",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "69105b57621ececd4aba30710b02070f3370befd3dab0e2059ae464506feba21"
+  },
+  {
+   "path": "Doc/readmeResources/fullSizeServo/OptEncBuild/step1.jpg",
+   "bytes": 261542,
+   "git_blob_sha": "65b869b259502aff49da60cfb07340ee3fdc5d66",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "a0a3c4219d9d4390232eb214bd084b31ed6a1e0dc456518c3cf5bea631bed064"
+  },
+  {
+   "path": "Doc/readmeResources/fullSizeServo/OptEncBuild/step2.jpg",
+   "bytes": 267697,
+   "git_blob_sha": "5e9429aaf88584e6b121551d9e76a16cbe8aeed0",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "17980a7e8156ad1a62a971955454793264c4ae3141d2e94621f706f7a8f8399e"
+  },
+  {
+   "path": "Doc/readmeResources/fullSizeServo/OptEncBuild/step3.jpg",
+   "bytes": 284537,
+   "git_blob_sha": "c1040bfccceb758f9b15ff2dea1ef0ec10378c3b",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "431eb2082f392ce968d33f3d7335a395e2ca1362509b282e7ef0af87afd8a82b"
+  },
+  {
+   "path": "Doc/readmeResources/fullSizeServo/OptEncBuild/step4.jpg",
+   "bytes": 304800,
+   "git_blob_sha": "183edf6e2dd5524b08fe0277971ffb5cc796b0c8",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "cbb5aea8028df74873a9b176f3eb83c172674000901abced202f71f11e1da0a3"
+  },
+  {
+   "path": "Doc/readmeResources/fullSizeServo/OptEncBuild/step5_1.jpg",
+   "bytes": 249637,
+   "git_blob_sha": "c73bc1e3f5d87ef97fa14400a166915df7444e7a",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "43cf8778770639fdb547f1d41cf0becaa12fe84d0f3e613b620f94e75611d363"
+  },
+  {
+   "path": "Doc/readmeResources/fullSizeServo/OptEncBuild/step5_2.jpg",
+   "bytes": 445022,
+   "git_blob_sha": "e0011bc9a531b2ae2212a80b75817263b1f84ea2",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "096decf3d3a3ee6acea01a67dc361e31e6f0ac34bba1d8ca0842778cc52253dd"
+  },
+  {
+   "path": "Doc/readmeResources/fullSizeServo/OptEncBuild/step6_1.jpg",
+   "bytes": 259393,
+   "git_blob_sha": "15564ac8983ffed54402d3903511e15820fe5459",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "22823c444c4b74293729e18449fe5e91336cb731ca316c060ee8652a913c6bbd"
+  },
+  {
+   "path": "Doc/readmeResources/fullSizeServo/OptEncBuild/step6_2.jpg",
+   "bytes": 317866,
+   "git_blob_sha": "27a94d8d62b48fe1bb11ece9e4c8586a205a3cc3",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "eeb039b65404558bfb714742c1174eeebf0177ab9588e3eb36afce94a50045f1"
+  },
+  {
+   "path": "Doc/readmeResources/fullSizeServo/OptEncBuild/step7.jpg",
+   "bytes": 718530,
+   "git_blob_sha": "c7a3cf34bc32b33c951b6f307910688999f4fcea",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "40fb2250424c7d5a231ce9850c27646f677c30a171e16c6ce3533042a7c6646b"
+  },
+  {
+   "path": "Doc/readmeResources/fullSizeServo/OptEncBuild/step8.jpg",
+   "bytes": 307459,
+   "git_blob_sha": "cd76f33bfe0f9f628ec76197c45a6c83fcf5b46e",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "620e531280c723ec2fe74963f7fcc32c020fa1090af70384462877f03c30ca19"
+  },
+  {
+   "path": "Doc/readmeResources/fullSizeServo/parts1.png",
+   "bytes": 513573,
+   "git_blob_sha": "0ee96d8f6f5de178a732ea0eb21cdc87856bc785",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "0c7577a47d04e6277fd5d495ad9b136c65b94903fa80357d67436bd29ff2f3e1"
+  },
+  {
+   "path": "Doc/readmeResources/fullSizeServo/parts1.svg",
+   "bytes": 581385,
+   "git_blob_sha": "7b0c431c14eeb64cc7c7132e8e6f515cfccf391b",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "99e7dca954fb3dfbf9af52eaf22a9a5bd3de4bc5164a3a9f3a2a322259779d81"
+  },
+  {
+   "path": "Doc/readmeResources/fullSizeServo/parts2.png",
+   "bytes": 383156,
+   "git_blob_sha": "c8096022da8f5f3e2e4d573cbadfdbf041ffad2f",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "d9fb8fc18e90055dd3c44da21bf08174c5962bc28ac5864ed25fb536c844da4c"
+  },
+  {
+   "path": "Doc/readmeResources/fullSizeServo/parts2.svg",
+   "bytes": 481207,
+   "git_blob_sha": "fd33e158f0e32c8b1e187baf5fb2e42b0fb622e0",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "364f4c4b7283ea5365daacf62a2183b7029a345e1809f59af1547588eb605bc5"
+  },
+  {
+   "path": "Doc/readmeResources/fullSizeServo/parts3.jpg",
+   "bytes": 449695,
+   "git_blob_sha": "9efd36889fbfa00de917b31b00266d53eb4036df",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "9002035f2b51afd81265c42c2cab4805fde1f0629451255063556a2d0e9f932a"
+  },
+  {
+   "path": "Doc/readmeResources/fullSizeServo/parts4.jpg",
+   "bytes": 391211,
+   "git_blob_sha": "142a29e6306dc78ad1e2f456f0b6e478deb568e7",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "cb0f7ab46bee0feaeabce121a81c7be29372d849a85c98fd9f5aae4647feb83c"
+  },
+  {
+   "path": "Doc/readmeResources/fullSizeServo/parts5.jpg",
+   "bytes": 519599,
+   "git_blob_sha": "05f03aad93c5dc8991a00f5ea2904b09ca2f8ca8",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "24a1958894ec36d3be57fe4332feeaaa2dbc7e286aa6b5c8440d7d559e8ecb17"
+  },
+  {
+   "path": "Doc/readmeResources/fullSizeServo/parts6.jpg",
+   "bytes": 529681,
+   "git_blob_sha": "16d984468ad1fb61ac5e7450c5454199d558b615",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "a1bfc64316c6e31442488402b4811765eec26c65400682f39b1882997d87fe35"
+  },
+  {
+   "path": "Doc/readmeResources/microServoBuild/1_disassemble1.png",
+   "bytes": 515206,
+   "git_blob_sha": "5d85cfc52fd985fd93a0104b00f4ebf2d77bc2f6",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "0fb37f6cadede4260269bcfa48cab40e23ee2d4abd4750ad6d8d1fa02e946cb9"
+  },
+  {
+   "path": "Doc/readmeResources/microServoBuild/1_disassemble2.png",
+   "bytes": 549645,
+   "git_blob_sha": "b3c792c655c42ac5133ec8f4603e81d2c5554cf6",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "07308f2800d519257997525d934483d0a7b785d69b15b252312e009cf121fec7"
+  },
+  {
+   "path": "Doc/readmeResources/microServoBuild/1_disassemble3.png",
+   "bytes": 557709,
+   "git_blob_sha": "4b30cac2953b9629993e266b9f47dcf4838e8df9",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "3595f60d10f4d35de4b9d13f0328920f61d0b1694f1b504e05ea9a3436e5f415"
+  },
+  {
+   "path": "Doc/readmeResources/microServoBuild/2_modifyMotor1.png",
+   "bytes": 474835,
+   "git_blob_sha": "f8acb697eace0754190c7c871920b3b339b1dfd2",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "4393890c78d50a0fe9f1df9190ed2bd42e024148bc0c4d42dd22835a889c3674"
+  },
+  {
+   "path": "Doc/readmeResources/microServoBuild/2_modifyMotor2.png",
+   "bytes": 496689,
+   "git_blob_sha": "fd4d17313700aab1c691e534d4939dc67c0456ed",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "4eb02dfa04f225a9bf0777ca51ef1618c5e200d3f4be11655ffc05b2ce240b28"
+  },
+  {
+   "path": "Doc/readmeResources/microServoBuild/2_modifyMotor3.jpg",
+   "bytes": 780594,
+   "git_blob_sha": "7e493315e70a42d977b92315148fe734ce874222",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "2f9339ca8126e171c6b886422f2a4e013a50a5879ddbcb5aab24d70afedf3dd6"
+  },
+  {
+   "path": "Doc/readmeResources/microServoBuild/2_modifyMotor4.jpg",
+   "bytes": 594882,
+   "git_blob_sha": "bc886a4b793f3aba627d4773b1292c9c5ff0ad70",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "bd53f9c6a860c7e062bf005d20b1cd1e9a9e13c4b62c32acae044a42f2a04116"
+  },
+  {
+   "path": "Doc/readmeResources/microServoBuild/2_modifyMotor5.jpg",
+   "bytes": 1326640,
+   "git_blob_sha": "ce60fd68caaec36724f6ea422a01d8f2e93629a1",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "872a0c86332fd328a82a6515e94b712157f9d07b9069e9cd21433539b2746778"
+  },
+  {
+   "path": "Doc/readmeResources/microServoBuild/2_modifyMotor6.jpg",
+   "bytes": 512826,
+   "git_blob_sha": "f6a997e5d2a73d3e5044b5f2546de703e4f1e06c",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "853e65365c5b2dce63f69356d298903f82e2e37c670ea5e40a3c8b29d03e1506"
+  },
+  {
+   "path": "Doc/readmeResources/microServoBuild/2_modifyMotor7.png",
+   "bytes": 441953,
+   "git_blob_sha": "4741e1ceb6228397fbebef18719122f003d60904",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "d6062ab7566cff8fe566a05c04d9da16d102426fd70054498a88a97bd43c3bbc"
+  },
+  {
+   "path": "Doc/readmeResources/microServoBuild/2_modifyMotor8.png",
+   "bytes": 541692,
+   "git_blob_sha": "e5c2084422071a87c074c371c7a5053ae7cf6347",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "d3aa95942aad346e23ca5b8e121abfb07b2c51dd72c693d4c1cd374a445dc140"
+  },
+  {
+   "path": "Doc/readmeResources/microServoBuild/2_modifyMotor9.png",
+   "bytes": 277965,
+   "git_blob_sha": "eca01cea56a83514eb4c42a4604dafb61e4d0ba0",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "a49045045d6b607bea6592bfefacf4c6c8e05bf3778180134a069d49fe9e82fd"
+  },
+  {
+   "path": "Doc/readmeResources/microServoBuild/3_opticalEncoderSensors1.png",
+   "bytes": 553732,
+   "git_blob_sha": "db2bee5c305a3cba8788b5fb3d15d8f860f85ea9",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "9fc78f92ea4c42fc6a73f8b0382961e60bfbf6c7024c0bb7881284b7cb7360cd"
+  },
+  {
+   "path": "Doc/readmeResources/microServoBuild/3_opticalEncoderSensors2.png",
+   "bytes": 422912,
+   "git_blob_sha": "72a3e8bce717501ff5832b027f4898ef3f53c117",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "2f56cad4478e56a25f934e3f169dd7933e1287d008474533bf4d8b1ebfe21a8c"
+  },
+  {
+   "path": "Doc/readmeResources/microServoBuild/3_opticalEncoderSensors3.png",
+   "bytes": 302383,
+   "git_blob_sha": "3e0388453b1784fbdb6d2185b080d3c1d1a2a04b",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "75575c014b9923c5fcf1a0e7af9155f3e4e13f42ecae4495608268a521c3f727"
+  },
+  {
+   "path": "Doc/readmeResources/microServoBuild/3_opticalEncoderSensors4.png",
+   "bytes": 451448,
+   "git_blob_sha": "dbd15a4dfb5331a62f2984b775cd6b1ae88f5a98",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "2078971dccc797d9698d15f7e560eaac1ad29997389877a4120aa5da17d29fb3"
+  },
+  {
+   "path": "Doc/readmeResources/microServoBuild/3_opticalEncoderSensors5.png",
+   "bytes": 316506,
+   "git_blob_sha": "7c8a7a6d3706bb48c955d01f01f836bf3543158d",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "66a51a39461b3a38c0b5348bd5dffd95aeab49541ad496374ca6debb5ac8d6e7"
+  },
+  {
+   "path": "Doc/readmeResources/microServoBuild/3_opticalEncoderSensors6.png",
+   "bytes": 218480,
+   "git_blob_sha": "83d4557489bf7af9c13d384df38fc786a8eea39e",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "4b422d8aab0e1a8cdec6c224b7448596c3fb6a74e9f28d30e7714c174069206a"
+  },
+  {
+   "path": "Doc/readmeResources/microServoBuild/3_opticalEncoderSensors7.png",
+   "bytes": 257330,
+   "git_blob_sha": "e427bdcbae99a8f0cd74fd2997a7da90ed752c40",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "24439edd82d702c6d62fcdbf153ea8c89b67b095a776fa89515b8ecffc9e7f58"
+  },
+  {
+   "path": "Doc/readmeResources/microServoBuild/3_opticalEncoderSensors8.png",
+   "bytes": 95362,
+   "git_blob_sha": "d71485ad30db0ed9e9f5b3d7ca7e7725ecf37923",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "cfe7b62ac949cc9092f32621a15539b87f6706dfebce242c810b971901841caf"
+  },
+  {
+   "path": "Doc/readmeResources/microServoBuild/4_sensorsWiring1.png",
+   "bytes": 380289,
+   "git_blob_sha": "0c4c31a86e97df8187df350e5758ae2d7399be22",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "39ab30cf1389f6c9cbe5578dc13120f887f72b0646f7716598068df2927205dd"
+  },
+  {
+   "path": "Doc/readmeResources/microServoBuild/4_sensorsWiring2.png",
+   "bytes": 331442,
+   "git_blob_sha": "2dcaf500037ae97503813f347d4b9beef63ea0ad",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "024bd6003a03f5fd155c2596d4c61a552e1b4fcf35bb4d42470ca96ea5636923"
+  },
+  {
+   "path": "Doc/readmeResources/microServoBuild/4_sensorsWiring3.png",
+   "bytes": 500146,
+   "git_blob_sha": "1052d04df47b1675fe7f0b565822ca24547e5ce0",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "b1cee988e58c936ad96c0432d022f9efcac5dd0097e7ad3d1ee8b65f186c3369"
+  },
+  {
+   "path": "Doc/readmeResources/microServoBuild/4_sensorsWiring4.png",
+   "bytes": 275728,
+   "git_blob_sha": "675099f71fd7a94457b089625ab9c6d1fd20cdb5",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "f5fd03bb96b91dd893515392685d8e62b24ae43502edb0af714ac74d835f926b"
+  },
+  {
+   "path": "Doc/readmeResources/microServoBuild/5_mounting1.png",
+   "bytes": 279025,
+   "git_blob_sha": "78015cc55e9a10881ba8a094b53967e080060565",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "767a6bdc2a2015bb810412aba6192528623c7f9c9a207f21c1c086f29525985e"
+  },
+  {
+   "path": "Doc/readmeResources/microServoBuild/5_mounting2.png",
+   "bytes": 398809,
+   "git_blob_sha": "fd591dcecb265d456e1ed61a7cafd891f54a165c",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "764cc2cfe9b03bc14b404346793e6298cd68a69810d0e6ab1593a2f8052503fa"
+  },
+  {
+   "path": "Doc/readmeResources/microServoBuild/5_mounting3.png",
+   "bytes": 207113,
+   "git_blob_sha": "dce24dc1e20c066efc17202b4d56583d97f0ecfc",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "89c3db54e863f8f0349ed298a8cff6915ba35b61d069537092b2f9037a6ffa5c"
+  },
+  {
+   "path": "Doc/readmeResources/microServoBuild/5_mounting4.png",
+   "bytes": 504875,
+   "git_blob_sha": "4e04080cc1b2f66fb1ca52a778b6777a9a2cfe3a",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "b0b30d26a129bd3ba61ed26242e575599d0213fefd42ed60bc2797b52112f218"
+  },
+  {
+   "path": "Doc/readmeResources/robot.jpg",
+   "bytes": 387431,
+   "git_blob_sha": "eb2002a2b6c04c5d5a41f13a798190e3313da424",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "d128552a3d9a2cca82212c84100a32d53baa8d774178b1d3da3358daaf546208"
+  },
+  {
+   "path": "LICENSE.txt",
+   "bytes": 253,
+   "git_blob_sha": "664386830082950a93ca2609f5b6328d39818dcb",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "7ff34c9bef4e319e3190731fb05982c22f1fa105888371c24c628fe3fed1b893"
+  },
+  {
+   "path": "PcbDesignes/burnBootloaderWithOpenOCD.txt",
+   "bytes": 1339,
+   "git_blob_sha": "e1dc70e1c2b9d4c8c97e5773d8c4233bdae5772a",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "313e1226f260d18a18dada9473afa9fac5e604d5ba87605bb5e7c525cb464eab"
+  },
+  {
+   "path": "PcbDesignes/combined/.gitignore",
+   "bytes": 30,
+   "git_blob_sha": "6274386c4e68e39aaf3532a4a9ca54c84ece66f6",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "2f93e07aea5a751472994699735f4ab43bf432dfee8e42bd3ab8b4ecc3b344d6"
+  },
+  {
+   "path": "PcbDesignes/combined/Footprints/Motor17mm.kicad_mod",
+   "bytes": 1697,
+   "git_blob_sha": "45ca2e4b73467382a4fe921f589ead1a66f0c417",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "31615cfb4d41bdac12c4b533c020b8cd096a3fb2170fcc99286c5edc587d3a7f"
+  },
+  {
+   "path": "PcbDesignes/combined/MCU_Microchip_SAMD/MCU_Microchip_SAMD.dcm",
+   "bytes": 22449,
+   "git_blob_sha": "5593496429f766bc27beb0ff3bae5f5571049bd5",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "1255c8587da48f421338d8997577503325e9752fbf7b9a2b80267712badf09a5"
+  },
+  {
+   "path": "PcbDesignes/combined/MCU_Microchip_SAMD/MCU_Microchip_SAMD.kicad_sym",
+   "bytes": 216287,
+   "git_blob_sha": "6b3384c63ba454d1799d07ea97ef27e0d1e3191e",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "0ff2733c4bfd4b30e69a990662d61d6b2ad1b51e5aa1281a32644d6dd48e0fb5"
+  },
+  {
+   "path": "PcbDesignes/combined/MCU_Microchip_SAMD/MCU_Microchip_SAMD.lib",
+   "bytes": 31578,
+   "git_blob_sha": "0335bb4a6f3ca776291e0ec8365e3b2ef3dd7d2b",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "0e9be95677ec60d3be734b82d607d490bac883f35bd2e0d0f295c697eadfcd86"
+  },
+  {
+   "path": "PcbDesignes/combined/combined-rescue.kicad_sym",
+   "bytes": 11496,
+   "git_blob_sha": "2acb23a473782ec4c78aa5e31cccfac68d1a00d4",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "9ba415d36a690f0ec76390e8bc55ac1798383b431584dd57730ce10834f6a9b1"
+  },
+  {
+   "path": "PcbDesignes/combined/combined.kicad_pcb",
+   "bytes": 253189,
+   "git_blob_sha": "104d931baf5f96d1c197223b86c1ce7ef81e0251",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "c0c1f7e001ae72c9ac74d60c47c6ac75618ebce5f8b9cedf56aeb46cc15cd1c0"
+  },
+  {
+   "path": "PcbDesignes/combined/combined.kicad_prl",
+   "bytes": 1276,
+   "git_blob_sha": "8cd0975b588c5edee7655a7fe05761f8c8e60978",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "0fdc61c833b91023fe08d5aa7fcda8350d882f82591e25ee07c1e136b7f4e336"
+  },
+  {
+   "path": "PcbDesignes/combined/combined.kicad_pro",
+   "bytes": 17883,
+   "git_blob_sha": "fa895d9dbdc90a181ef3c6e58e056944bc2ce4a4",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "d67b9c84d71e95320b50dace9d04d0149fa4a090c4d8c9aef8e484eb839fb188"
+  },
+  {
+   "path": "PcbDesignes/combined/combined.kicad_sch",
+   "bytes": 114716,
+   "git_blob_sha": "38517969ac8dfe3fcfe968cfe1b3018c710629f8",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "81b6da66998412877682239d46d20e89d8ef2706fca7035014dead77df873ff3"
+  },
+  {
+   "path": "PcbDesignes/combined/combined.xml",
+   "bytes": 40207,
+   "git_blob_sha": "24fd664f1835f5042a839ef88fef9bf595c4aa7d",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "cb01f5c45ab22f1cb24075a7a67f1894ac02da4b4a5977169a0c36a4dd308eb1"
+  },
+  {
+   "path": "PcbDesignes/combined/fp-lib-table",
+   "bytes": 124,
+   "git_blob_sha": "0c4b7e1d9e2a6223ddeffef4f7fcad1caf56aa4f",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "975aaaeaa5f4eebb524608a6b58c18ecc5d7a5d7e3dbb7e92eff89a9bbfda616"
+  },
+  {
+   "path": "PcbDesignes/combined/manufacture/gerber.zip",
+   "bytes": 58999,
+   "git_blob_sha": "1d2a7fe5519f9195e03851bd375159d8c969d769",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "195cc5eb43ad932aeab07109ae9a411ae4b2ea8ec517a4facbfb57a8dbbf5ff0"
+  },
+  {
+   "path": "PcbDesignes/combined/manufacture/gerber/combined-B_Cu.gbl",
+   "bytes": 58836,
+   "git_blob_sha": "c3e46cc8c2c5f69b503cd58415bc3174a3cc1a69",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "0b58c1c49f3e9bda76e312b772e466f8072ca4ec9e6d85a0c17bf05e42c4e516"
+  },
+  {
+   "path": "PcbDesignes/combined/manufacture/gerber/combined-B_Mask.gbs",
+   "bytes": 2668,
+   "git_blob_sha": "2723b9cafc3cde5b00e2bcc583fbe004e04215a6",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "0c650006f281537aedd45d81d19c5182c9a3c0b0f8d9d3df8a5944e8b89a21be"
+  },
+  {
+   "path": "PcbDesignes/combined/manufacture/gerber/combined-B_Paste.gbp",
+   "bytes": 929,
+   "git_blob_sha": "a8f4e3456a7e2de30c8294a000e59e9a212e1369",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "27d7d63c9043f4957dabee1baeb1286ba4a100c6bad39b194a20c9022e064994"
+  },
+  {
+   "path": "PcbDesignes/combined/manufacture/gerber/combined-B_Silkscreen.gbo",
+   "bytes": 31012,
+   "git_blob_sha": "ce6dd3a31df3ea7d790a934d39f2d10b3bd07782",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "1760ca9d2ef618aa7a913c63abbb6ba4cf0b721542832d4e84330c9e10dadc89"
+  },
+  {
+   "path": "PcbDesignes/combined/manufacture/gerber/combined-Edge_Cuts.gm1",
+   "bytes": 1258,
+   "git_blob_sha": "04af47fa70d2860acbe90c80ebaf7aca7850fb2c",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "fdca4f2971bf9f0decc83bcad3af1372fe7d2ea5e9da9fc55dc42abcaa8ce0b0"
+  },
+  {
+   "path": "PcbDesignes/combined/manufacture/gerber/combined-F_Cu.gtl",
+   "bytes": 21981,
+   "git_blob_sha": "cf8ac69607cfe281f0f25bf88fd8da969b3152ba",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "13c645783fa7e6d78384bfd9a90c4f456c17686cd98a63c3a6306b9030ef9d0d"
+  },
+  {
+   "path": "PcbDesignes/combined/manufacture/gerber/combined-F_Mask.gts",
+   "bytes": 6355,
+   "git_blob_sha": "d1cea584722909076b747d490a2cde4f7117d521",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "95b80c0285e77d9e583ef446bba3d1c9f63bbc4bfa2dea93a2818883df1dc876"
+  },
+  {
+   "path": "PcbDesignes/combined/manufacture/gerber/combined-F_Paste.gtp",
+   "bytes": 5323,
+   "git_blob_sha": "b1c9a0a5d87e8cb38b3d2d0ce5274b877553e651",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "6440344695cdbb089efdd3f0bec058f313327f827f0e8ee83e5f2d9fed585e88"
+  },
+  {
+   "path": "PcbDesignes/combined/manufacture/gerber/combined-F_Silkscreen.gto",
+   "bytes": 32938,
+   "git_blob_sha": "211b8827f5457ac554ea1d7fdab8b506cf705abc",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "d55da941676841669c5021c0fb8ebfe9fe47e14c1305c7f6b7c2e9ccba61d5e9"
+  },
+  {
+   "path": "PcbDesignes/combined/manufacture/gerber/combined-NPTH-drl_map.gbr",
+   "bytes": 4216,
+   "git_blob_sha": "630512782ae7877aad21b8fb115f80aeebc62919",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "48028f3499ee5d2ca531590321a0e94beb5641315b8f9b4d19f5de5723861a69"
+  },
+  {
+   "path": "PcbDesignes/combined/manufacture/gerber/combined-NPTH.drl",
+   "bytes": 313,
+   "git_blob_sha": "71ceb7657d867642ce55643380d104997ec6460b",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "6f74a3949846b834e02d8a3b3f77e7fee671a4d01ebf5d5b19754e19d0fe8956"
+  },
+  {
+   "path": "PcbDesignes/combined/manufacture/gerber/combined-PTH-drl_map.gbr",
+   "bytes": 89380,
+   "git_blob_sha": "5753974c1b2ad2000b7d7ff35737f7b181c5c7b0",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "876958fed5d8de426f48a5b2bdb73ab17f57439718f3652b927c7f99ef479d5c"
+  },
+  {
+   "path": "PcbDesignes/combined/manufacture/gerber/combined-PTH.drl",
+   "bytes": 1333,
+   "git_blob_sha": "d8a772feeb6a36ddf90b8a541a05550b9a997128",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "98811745b242e605683a41d6120f32ece103dda72a2107e75db64784763caae1"
+  },
+  {
+   "path": "PcbDesignes/combined/manufacture/jlcpcbPcbaBOM.csv",
+   "bytes": 391,
+   "git_blob_sha": "74d1c4e24d570ef5978f9bcf0a8050035820e737",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "bcd2c36d0304bc744df86c80f9fa5700f96c9780dc353fcf70e9746a80394439"
+  },
+  {
+   "path": "PcbDesignes/combined/manufacture/jlcpcbPcbaCPL.csv",
+   "bytes": 754,
+   "git_blob_sha": "9e42f6201e7cfb30588ec98f10d2d89b765b53e3",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "ecccf253791b06afcc13f66ccd740149080efc95b81a78ed20746159777d8b6e"
+  },
+  {
+   "path": "PcbDesignes/combined/sym-lib-table",
+   "bytes": 270,
+   "git_blob_sha": "f57d00c9c04762a04d8fec0c6e31b6e8dc7cfd7b",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "20169a5c744bf4562679d020f44430fcffb06907eabe883bb82de445b544ee0b"
+  },
+  {
+   "path": "PcbDesignes/legacy/MicroServo/MainPcb/MainPcb.kicad_pcb",
+   "bytes": 39516,
+   "git_blob_sha": "617e2d3b5808246a43add842b5bf5e457e5cffac",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "71b23f0e4387611c212a4d13730ebd841d35c347c81248a71fbb30ba12f83b42"
+  },
+  {
+   "path": "PcbDesignes/legacy/MicroServo/MainPcb/MainPcb.pro",
+   "bytes": 688,
+   "git_blob_sha": "152769cb7209ca4e1fc17e8154dad5ded6b9d8e4",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "89fa55a72e7ff715e2cf991e020aedf8527dfcaf19fd56dddd69eb0267a16e94"
+  },
+  {
+   "path": "PcbDesignes/legacy/MicroServo/MainPcb/MainPcb.sch",
+   "bytes": 10239,
+   "git_blob_sha": "5a9b5cb28bc6675a2f972ec471bbd8ed519964fe",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "5aa6f40ddd33afe1f2c36e2b1b58eab7679c7e0e61c16f6c2dece958663debcd"
+  },
+  {
+   "path": "PcbDesignes/legacy/MicroServo/MainPcb/New_Library.lib",
+   "bytes": 2662,
+   "git_blob_sha": "bbb62496c50e103004046b4c46add453d378e656",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "9bbf985ddc953f4aa995470a49080d708398ba2e5d115c14bdb59a97c51b2a42"
+  },
+  {
+   "path": "PcbDesignes/legacy/MicroServo/MainPcb/sym-lib-table",
+   "bytes": 112,
+   "git_blob_sha": "e6302310087c789fb72cb1d3edec6cecaacfe554",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "bebeaf63877076a0f023eb3cd2220aa81bc6a256bdafc390eaa76a416378c0f1"
+  },
+  {
+   "path": "PcbDesignes/legacy/ServoCoreless/As5048aEncoderBoard/AS5048A-HTSP-500.lib",
+   "bytes": 1334,
+   "git_blob_sha": "b1949cf8b3a2b9cd64db7a6c1ef979a8e58e1dce",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "08a8a558e2e36e3cd5f2e5f78ec8293a68d013996f4f3d1e58f941c24e6d47b0"
+  },
+  {
+   "path": "PcbDesignes/legacy/ServoCoreless/As5048aEncoderBoard/AS5048A-HTSP-500.mod",
+   "bytes": 3618,
+   "git_blob_sha": "36fff9f02a3e3feef7963e72978d18634df1bc94",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "d9cf6f5649a14a930a3a18e4853704c0ebe6636a2b4cc675468d0904e2bd91e5"
+  },
+  {
+   "path": "PcbDesignes/legacy/ServoCoreless/As5048aEncoderBoard/AS5048A.dcm",
+   "bytes": 48,
+   "git_blob_sha": "5f3ed79b79731d3d1ca39cfaa9a2dda60617b802",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "3edaf78b25030c04a69963a154a9b5ce1c45ff102dafa2dd42228ecf049608b3"
+  },
+  {
+   "path": "PcbDesignes/legacy/ServoCoreless/As5048aEncoderBoard/As5048aEncoderBoard.kicad_pcb",
+   "bytes": 22042,
+   "git_blob_sha": "b3a8baafbc8ca25a25f4379904672911d84b589e",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "09bd65ca985547ba538a8afff390a46b446bf41f890fb4ec9952a1792eb758a4"
+  },
+  {
+   "path": "PcbDesignes/legacy/ServoCoreless/As5048aEncoderBoard/As5048aEncoderBoard.pro",
+   "bytes": 688,
+   "git_blob_sha": "152769cb7209ca4e1fc17e8154dad5ded6b9d8e4",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "89fa55a72e7ff715e2cf991e020aedf8527dfcaf19fd56dddd69eb0267a16e94"
+  },
+  {
+   "path": "PcbDesignes/legacy/ServoCoreless/As5048aEncoderBoard/As5048aEncoderBoard.sch",
+   "bytes": 4741,
+   "git_blob_sha": "a5aab19ab77041bcd93561a3a2b214c95386ca23",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "484dfa15e672cb1220813168eae353b0e37dc794f3ce89c383ff93651fd35466"
+  },
+  {
+   "path": "PcbDesignes/legacy/ServoCoreless/As5048aEncoderBoard/fp-lib-table",
+   "bytes": 121,
+   "git_blob_sha": "9a07b21e5dfc1f1a85db1185115f13c6bc4a257f",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "49eda216aea2382a9b91023ca77488eed8c1f45289a8c1bac373fd33876b8343"
+  },
+  {
+   "path": "PcbDesignes/legacy/ServoCoreless/As5048aEncoderBoard/sym-lib-table",
+   "bytes": 122,
+   "git_blob_sha": "b9d9d3dd8ab759bbc9dc2c7ae2f23dfe22e8eb4b",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "0580a5a60f1370c3d87384d53c3855856db1a5062c7a9e687dce79b4b618c734"
+  },
+  {
+   "path": "PcbDesignes/legacy/ServoCoreless/MainPcb/MainPcb.kicad_pcb",
+   "bytes": 48584,
+   "git_blob_sha": "ca5398d32e6c0826057c7550bd451e4f9e9a21ea",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "72cd547fc8ade7ce4b55a57ec11cbcdbd508b5d5b52e929b9e4541adba352ed8"
+  },
+  {
+   "path": "PcbDesignes/legacy/ServoCoreless/MainPcb/MainPcb.pro",
+   "bytes": 688,
+   "git_blob_sha": "152769cb7209ca4e1fc17e8154dad5ded6b9d8e4",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "89fa55a72e7ff715e2cf991e020aedf8527dfcaf19fd56dddd69eb0267a16e94"
+  },
+  {
+   "path": "PcbDesignes/legacy/ServoCoreless/MainPcb/MainPcb.sch",
+   "bytes": 10329,
+   "git_blob_sha": "10e1b8666e16624f21fa20aee264e58530973bc6",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "34f2650c8bcef1e526e0c4044bc6cd01c63fc9dd3862de917da955cdc80bb004"
+  },
+  {
+   "path": "PcbDesignes/legacy/ServoCoreless/MainPcb/New_Library.lib",
+   "bytes": 2662,
+   "git_blob_sha": "bbb62496c50e103004046b4c46add453d378e656",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "9bbf985ddc953f4aa995470a49080d708398ba2e5d115c14bdb59a97c51b2a42"
+  },
+  {
+   "path": "PcbDesignes/legacy/ServoCoreless/MainPcb/sym-lib-table",
+   "bytes": 112,
+   "git_blob_sha": "e6302310087c789fb72cb1d3edec6cecaacfe554",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "bebeaf63877076a0f023eb3cd2220aa81bc6a256bdafc390eaa76a416378c0f1"
+  },
+  {
+   "path": "PcbDesignes/legacy/ServoCoreless/OpticalEncoder/OpticalEncoder.kicad_pcb",
+   "bytes": 19152,
+   "git_blob_sha": "7e39da58d021bb184e2853624926d6f3a3705db9",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "70bb8ee9f8cfc3cd84546df34ab8ef8a888ff98df6b4b5c22796413e86dde6cf"
+  },
+  {
+   "path": "PcbDesignes/legacy/ServoCoreless/OpticalEncoder/OpticalEncoder.pro",
+   "bytes": 688,
+   "git_blob_sha": "152769cb7209ca4e1fc17e8154dad5ded6b9d8e4",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "89fa55a72e7ff715e2cf991e020aedf8527dfcaf19fd56dddd69eb0267a16e94"
+  },
+  {
+   "path": "PcbDesignes/legacy/ServoCoreless/OpticalEncoder/OpticalEncoder.sch",
+   "bytes": 3762,
+   "git_blob_sha": "dd1c96d443f0762645860f44726058fcbefb7d66",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "c7a2b898c4fc2840010840dfb95c89837ec3a51649ea6165a44844631af1e56e"
+  },
+  {
+   "path": "Python/ServoProjectModules/ArduinoManager.py",
+   "bytes": 8110,
+   "git_blob_sha": "8f0e723188e843ade55dfd43cb20d40931906fd5",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "f07e82e5f6f93dd0ec0f503e9b45465b8cd13c9e6e0b563bf3b80c60ce94d4b9"
+  },
+  {
+   "path": "Python/ServoProjectModules/CalibrationAnalyzers/Helper.py",
+   "bytes": 15792,
+   "git_blob_sha": "9cf2deaad9bb3d3c6eda49dcd7d25f4c59fcd295",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "8116d29e6c3f83a74cdbf4645f46cd74bf9684197aa63b9b67130b0ce47404bc"
+  },
+  {
+   "path": "Python/ServoProjectModules/CalibrationAnalyzers/MotorCoggingTorque.py",
+   "bytes": 22795,
+   "git_blob_sha": "c5008535f4608531e5676529f30dc685330c61b9",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "aba4d49eec977de3049c16e2c67a2f1c0a4cfb078d3da1d76b71f320522108cd"
+  },
+  {
+   "path": "Python/ServoProjectModules/CalibrationAnalyzers/OpticalEncoder.py",
+   "bytes": 47339,
+   "git_blob_sha": "c7a4cb431f3181487993b42f885b38a9fa152139",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "fedd93f9a323816d8f05afe0be0f464e4ffb9d271989ad9ed36efc36241fc9bd"
+  },
+  {
+   "path": "Python/ServoProjectModules/CalibrationAnalyzers/OutputEncoder.py",
+   "bytes": 27691,
+   "git_blob_sha": "4bbbac305fb634424d8baf1101db70421159f651",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "203cb656ffc4cf6d6cbd5f614e429329091f42bee85ed9ae3204c693debf1666"
+  },
+  {
+   "path": "Python/ServoProjectModules/CalibrationAnalyzers/PwmNonlinearity.py",
+   "bytes": 18118,
+   "git_blob_sha": "f4b3c84b2837e72cd410b7cab7e55645aa083a2c",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "070f0aacc42c2b756635f972610582528af1e801684bc35069848b9d2d5feac6"
+  },
+  {
+   "path": "Python/ServoProjectModules/CalibrationAnalyzers/SystemIdentification.py",
+   "bytes": 54387,
+   "git_blob_sha": "f7a221bf9a55e75dec25366f8222b1f78fd6e36f",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "43d9b841bf47250c1d75b250a7a1749ae47e5d422a04fb3a8b424d4476f38e87"
+  },
+  {
+   "path": "Python/ServoProjectModules/CalibrationAnalyzers/TestControlLoop.py",
+   "bytes": 10148,
+   "git_blob_sha": "f80f2df09932fcd766094610f33819e92d03645b",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "5148b5120daf48a8855b8b1ed95b06f49c436eb2cc1a5f0db478838f55ad970a"
+  },
+  {
+   "path": "Python/ServoProjectModules/CalibrationAnalyzers/__init__.py",
+   "bytes": 0,
+   "git_blob_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "Python/ServoProjectModules/Communication.py",
+   "bytes": 37348,
+   "git_blob_sha": "668298e617db883d2fb0fe7b791189094dc28358",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "ccdb74978a41d1d3db90cb949ce503468aa36f945e20fd1eb79d2f6526746212"
+  },
+  {
+   "path": "Python/ServoProjectModules/ConfigurationGui.py",
+   "bytes": 28082,
+   "git_blob_sha": "9597ff9cc6a886c55fa90d11564fe96ef33bbcdc",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "1c66c3cb8aa45167321efec081085de4add2b3f18d406ad6aba15d56360563ff"
+  },
+  {
+   "path": "Python/ServoProjectModules/DependencyHandler.py",
+   "bytes": 3181,
+   "git_blob_sha": "c9cc45f31a7ca8b341ae6336c5091ad992c44ce8",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "d473f3ddd472d72d8e8e8e8cd9cb28d433a0d5c61787daa3fd9dc0774ba5917b"
+  },
+  {
+   "path": "Python/ServoProjectModules/GuiHelper.py",
+   "bytes": 12882,
+   "git_blob_sha": "e3edba49ced85cd9e7387f2ae8a04b026504fe8f",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "930e54561a3f84d40e4d286e225eb97c349a226a362fb2d44d244de94ca7e20e"
+  },
+  {
+   "path": "Python/ServoProjectModules/__init__.py",
+   "bytes": 0,
+   "git_blob_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "Python/demo.py",
+   "bytes": 4559,
+   "git_blob_sha": "b0a319cec4ef81efb99d6d65e81c68b9264407d9",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "657b926cea69e8045bce6c91389784ab1cdd14babc02b099289019cee0817630"
+  },
+  {
+   "path": "Python/installDependencies.py",
+   "bytes": 199,
+   "git_blob_sha": "e45db61f3289c52d68f744d0d84f2866f93c3ccb",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "cbb002481281698d43fb337f94453d428eedae4cd70a60390af2650f120c84bf"
+  },
+  {
+   "path": "Python/lintPythonCode",
+   "bytes": 144,
+   "git_blob_sha": "9496005dba3275088e7caac1e813743a8aaa8821",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "b7d4953d75eec5acb569bc7f4b238cd784a01f077876ff80a6080903b8912674"
+  },
+  {
+   "path": "Python/runPythonTests",
+   "bytes": 132,
+   "git_blob_sha": "a5c223242bc9141b464a88883ba88d5b20902b13",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "a0173f12a5845545952df8241086504d8657d6fba6434155c7bb131559b224a2"
+  },
+  {
+   "path": "Python/tests/.pylintrc",
+   "bytes": 20280,
+   "git_blob_sha": "33fa02bf55ee567a94d98c8e702b73a45bbd81b3",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "cb439695f0e0d818df2d9399bc99afbf0780585ce8fb86f26a92d096e34590f2"
+  },
+  {
+   "path": "Python/tests/__init__.py",
+   "bytes": 0,
+   "git_blob_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "Python/tests/dataFiles/motorCoggingTorque.txt",
+   "bytes": 648816,
+   "git_blob_sha": "49517965f198fe87e2e01677b5163461c8532120",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "044eec5a9ac924fc9fbe08e102a5cded224508bc2d9e7169b56152bb14e5f2f9"
+  },
+  {
+   "path": "Python/tests/dataFiles/optEncTestData.txt",
+   "bytes": 3271000,
+   "git_blob_sha": "8d9b4ee3aaf7bc044f48397bb5ec72b76311eb0e",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "0ba0635497e717bf304e288a445569221187840f3580c74902e267684e582b14"
+  },
+  {
+   "path": "Python/tests/dataFiles/outputEncoderData.txt",
+   "bytes": 3150000,
+   "git_blob_sha": "625d70b5448100768a1eefbf94333a8b67e8cfba",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "82f64be21646c013c7bc3b3632ed65994a47b8673021ff3c193e123e2a99a71f"
+  },
+  {
+   "path": "Python/tests/dataFiles/sysTestDataSimOnArduino.txt",
+   "bytes": 2260890,
+   "git_blob_sha": "37f9e7e847bcc730b3c102f87e36c2dbe1ad6913",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "e95dc851dd818320e07a90c5c4f58fc2f9952cd08012c4df6d1e5ef9bd7cee23"
+  },
+  {
+   "path": "Python/tests/testCalibrationHelper.py",
+   "bytes": 3461,
+   "git_blob_sha": "c481929b3ab7281df67c9fe5c2a7c3cd9b0ae677",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "399852bcc491ebd41904ccb915b005663c6aed502489e21af439c2e10006d97c"
+  },
+  {
+   "path": "Python/tests/testCalibrationOpticalEncoder.py",
+   "bytes": 648,
+   "git_blob_sha": "c88baff9ca88a21183611c42f0c176a032e871f8",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "065a3ff8f358aed1c47e15f67c84add1a68b2d4cf506b9884a51f325120bb677"
+  },
+  {
+   "path": "Python/tests/testCalibrationSystemIdentification.py",
+   "bytes": 716,
+   "git_blob_sha": "fbdefd5463d0f2ad2a18b54c24db2b80948961c0",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "c16e640d744874bef0ef977d7dc48881e49018b2e5ccfa2afdabcf20c52171de"
+  },
+  {
+   "path": "Python/tests/testCommunication.py",
+   "bytes": 4844,
+   "git_blob_sha": "761858566c71f662c8aa1212bc3acaa4e0237fe9",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "e752949f285d33248c8abb03ad62474e2be85d9d512a567dd7db0dd431eea0c9"
+  },
+  {
+   "path": "Python/tests/testMotorCoggingTorque.py",
+   "bytes": 374,
+   "git_blob_sha": "bd83db5142eb879c492c9a6b1a52ac5e82799f91",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "ccc811c466f415d0af2bfe913d86ba98bc369fb176d05ed7e3f5ca4f8233adcf"
+  },
+  {
+   "path": "Python/tests/testOutputEncoder.py",
+   "bytes": 397,
+   "git_blob_sha": "2340001fffc11cd41f2315b1f415165f195908ff",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "295a8a32b94780c323904979ca7ea4872dd46506a97331ed171a23eb3aec391a"
+  },
+  {
+   "path": "README.md",
+   "bytes": 5782,
+   "git_blob_sha": "aa630cb7cb0bb52987410ac187f553579dc9758b",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "863f8b2b07f7cccc2be91d3b9ef69759e18d7389f156b5e58be0d496aabe9945"
+  }
+ ],
+ "all_blob_match": true,
+ "lfs_pointers": [],
+ "symlinks_not_mirrored": []
+}
