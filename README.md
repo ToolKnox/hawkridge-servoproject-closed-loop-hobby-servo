@@ -138,6 +138,7 @@ The values above are the upstream examples for the DS3225 and are a good startin
 ## Bill of Material and build guide (PDF)
 
 - **Bill of Material (web page):** [open in the browser](https://toolknox.github.io/hawkridge-servoproject-closed-loop-hobby-servo/bill-of-material.html) - click straight through to each part.
+- More Hawkridge builds: [browse every project with its parts list](https://toolknox.github.io/?utm_source=github&utm_medium=readme&utm_campaign=servoproject-closed-loop-hobby-servo)
 - [Bill of Material (PDF)](docs/Closed-Loop%20Hobby%20Servo%20Upgrade%20%28DS3225%29%20-%20remix%20of%20ServoProject%20-%20Bill%20of%20Material.pdf) - every part to buy, with shop links.
 - [Build Guide (PDF)](docs/Closed-Loop%20Hobby%20Servo%20Upgrade%20%28DS3225%29%20-%20remix%20of%20ServoProject%20-%20Build%20Guide.pdf)
 
